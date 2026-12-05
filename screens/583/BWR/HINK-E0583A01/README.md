@@ -26,8 +26,8 @@ Full **648×480** buffer only—never HEIGHT/2 paging.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-583-STELLAR-BWR](../../../../tags/hanshow/HS-583-STELLAR-BWR/pictures/HS-583-STELLAR-BWR-white-front-01.webp)](../../../../tags/hanshow/HS-583-STELLAR-BWR/README.md) | [HS-583-STELLAR-BWR](../../../../tags/hanshow/HS-583-STELLAR-BWR/README.md) |
-| [![HS-583-NEBULAR-BWR](../../../../tags/hanshow/HS-583-NEBULAR-BWR/pictures/HS-583-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-583-NEBULAR-BWR/README.md) | [HS-583-NEBULAR-BWR](../../../../tags/hanshow/HS-583-NEBULAR-BWR/README.md) |
+| [![HS-583-STELLAR-BWR](../../../../tags/hanshow/HS-583-STELLAR-BWR/pictures/HS-583-STELLAR-BWR-white-front-01.webp)](../../../../tags/hanshow/HS-583-STELLAR-BWR/) | [HS-583-STELLAR-BWR](../../../../tags/hanshow/HS-583-STELLAR-BWR/README.md) |
+| [![HS-583-NEBULAR-BWR](../../../../tags/hanshow/HS-583-NEBULAR-BWR/pictures/HS-583-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-583-NEBULAR-BWR/) | [HS-583-NEBULAR-BWR](../../../../tags/hanshow/HS-583-NEBULAR-BWR/README.md) |
 
 Example sketch: [panel.ino](../../../../tags/hanshow/HS-583-STELLAR-BWR/code/panel.ino).
 

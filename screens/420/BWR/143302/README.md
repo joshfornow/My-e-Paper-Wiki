@@ -21,7 +21,7 @@ Three-color **4.2"** panel, **400×300**, controller **UC8276**. Hanshow rear co
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-420-NEBULAR-BWR](../../../../tags/hanshow/HS-420-NEBULAR-BWR/pictures/HS-420-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-420-NEBULAR-BWR/README.md) | [HS-420-NEBULAR-BWR](../../../../tags/hanshow/HS-420-NEBULAR-BWR/README.md) |
+| [![HS-420-NEBULAR-BWR](../../../../tags/hanshow/HS-420-NEBULAR-BWR/pictures/HS-420-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-420-NEBULAR-BWR/) | [HS-420-NEBULAR-BWR](../../../../tags/hanshow/HS-420-NEBULAR-BWR/README.md) |
 
 Example sketch: [panel.ino](../../../../tags/hanshow/HS-420-NEBULAR-BWR/code/panel.ino).
 

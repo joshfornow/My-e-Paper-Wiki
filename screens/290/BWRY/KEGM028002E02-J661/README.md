@@ -27,7 +27,7 @@ TBD.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) | [HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) |
+| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/) | [HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) |
 
 <!-- photo-refs:start -->
 

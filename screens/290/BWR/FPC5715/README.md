@@ -26,7 +26,7 @@ No code example yet.
 
 | Tag                                                                                                                                                                        | Panel source                                                                |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [![HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) | [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) |
+| [![HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-290-NEBULAR-BWR/) | [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) |
 
 ## Panel photos
 
