@@ -15,5 +15,5 @@ Rear label:
 
 | Photo | Extracted references |
 | --- | --- |
-| [![HS-290-NEBULAR-BWR-black-back-01.png](../pictures/HS-290-NEBULAR-BWR-black-back-01.png)](../pictures/HS-290-NEBULAR-BWR-black-back-01.png) | `132311` (Date code / lot); `FCC ID: 2AYMM-NEBULAR-213K` (FCC / IC / CE / UKCA text); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-290R-N` (ESL tag model / SKU) |
-| [![HS-290-NEBULAR-BWR-black-front-01.png](../pictures/HS-290-NEBULAR-BWR-black-front-01.png)](../pictures/HS-290-NEBULAR-BWR-black-front-01.png) | `384 x 168` (Other useful string); `BWR` (Other useful string) |
+| [![HS-290-NEBULAR-BWR-black-back-01.webp](../pictures/HS-290-NEBULAR-BWR-black-back-01.webp)](../pictures/HS-290-NEBULAR-BWR-black-back-01.webp) | `132311` (Date code / lot); `FCC ID: 2AYMM-NEBULAR-213K` (FCC / IC / CE / UKCA text); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-290R-N` (ESL tag model / SKU) |
+| [![HS-290-NEBULAR-BWR-black-front-01.webp](../pictures/HS-290-NEBULAR-BWR-black-front-01.webp)](../pictures/HS-290-NEBULAR-BWR-black-front-01.webp) | `384 x 168` (Other useful string); `BWR` (Other useful string) |

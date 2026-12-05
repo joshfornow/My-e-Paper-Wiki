@@ -2,7 +2,7 @@
 
 Hanshow **Nebular-420R-N**, black housing.
 
-![Front](pictures/HS-420-NEBULAR-BWR-black-front-01.png)
+![Front](pictures/HS-420-NEBULAR-BWR-black-front-01.webp)
 
 ## Identity
 
@@ -49,30 +49,30 @@ See [code/panel.ino](code/panel.ino).
 
 | Photo                                                                                      | Extracted references                                                                                                                                             |
 | ------------------------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![HS-420-NEBULAR-BWR-black-back-01.png](pictures/HS-420-NEBULAR-BWR-black-back-01.png)     | `143409` (Date code / lot); `Hanshow` (Brand or vendor name); `M5LB` (Date code / lot); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
-| ![HS-420-NEBULAR-BWR-black-pinout-01.png](pictures/HS-420-NEBULAR-BWR-black-pinout-01.png) | `143302` (Date code / lot); `D5LB` (Date code / lot); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
-| ![HS-420-NEBULAR-BWR-black-pinout-02.png](pictures/HS-420-NEBULAR-BWR-black-pinout-02.png) | `612211` (Date code / lot); `C2LB` (Date code / lot); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
-| ![HS-420-NEBULAR-BWR-black-pinout-03.png](pictures/HS-420-NEBULAR-BWR-black-pinout-03.png) | `612326` (Date code / lot); `D5LB` (Date code / lot); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
+| ![HS-420-NEBULAR-BWR-black-back-01.webp](pictures/HS-420-NEBULAR-BWR-black-back-01.webp)     | `143409` (Date code / lot); `Hanshow` (Brand or vendor name); `M5LB` (Date code / lot); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
+| ![HS-420-NEBULAR-BWR-black-pinout-01.webp](pictures/HS-420-NEBULAR-BWR-black-pinout-01.webp) | `143302` (Date code / lot); `D5LB` (Date code / lot); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
+| ![HS-420-NEBULAR-BWR-black-pinout-02.webp](pictures/HS-420-NEBULAR-BWR-black-pinout-02.webp) | `612211` (Date code / lot); `C2LB` (Date code / lot); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
+| ![HS-420-NEBULAR-BWR-black-pinout-03.webp](pictures/HS-420-NEBULAR-BWR-black-pinout-03.webp) | `612326` (Date code / lot); `D5LB` (Date code / lot); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-420R-N` (ESL tag model / SKU) |
 
 ## Photos
 
 ### Front
 
-![HS 420 NEBULAR BWR black front 01](pictures/HS-420-NEBULAR-BWR-black-front-01.png)
+![HS 420 NEBULAR BWR black front 01](pictures/HS-420-NEBULAR-BWR-black-front-01.webp)
 
 ### Back
 
-![HS 420 NEBULAR BWR black back 01](pictures/HS-420-NEBULAR-BWR-black-back-01.png)
+![HS 420 NEBULAR BWR black back 01](pictures/HS-420-NEBULAR-BWR-black-back-01.webp)
 
 ### Pinout
 
-![HS 420 NEBULAR BWR black pinout 01](pictures/HS-420-NEBULAR-BWR-black-pinout-01.png)
+![HS 420 NEBULAR BWR black pinout 01](pictures/HS-420-NEBULAR-BWR-black-pinout-01.webp)
 
-![HS 420 NEBULAR BWR black pinout 02](pictures/HS-420-NEBULAR-BWR-black-pinout-02.png)
+![HS 420 NEBULAR BWR black pinout 02](pictures/HS-420-NEBULAR-BWR-black-pinout-02.webp)
 
-![HS 420 NEBULAR BWR black pinout 03](pictures/HS-420-NEBULAR-BWR-black-pinout-03.png)
+![HS 420 NEBULAR BWR black pinout 03](pictures/HS-420-NEBULAR-BWR-black-pinout-03.webp)
 
-![HS 420 NEBULAR BWR black pinout 04](pictures/HS-420-NEBULAR-BWR-black-pinout-04.png)
+![HS 420 NEBULAR BWR black pinout 04](pictures/HS-420-NEBULAR-BWR-black-pinout-04.webp)
 
 ## Compatible third-party firmware
 

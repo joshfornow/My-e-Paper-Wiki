@@ -2,7 +2,7 @@
 
 SES-imagotag / **Vusion** 2.6" class tag (Pervasive panel).
 
-![Front](pictures/VU-2.6-GU110-BWR-black-front-01.png)
+![Front](pictures/VU-2.6-GU110-BWR-black-front-01.webp)
 
 ## Identity
 
@@ -44,42 +44,42 @@ See [code/panel.ino](code/panel.ino).
 
 | Photo                                                                                | Extracted references                                                                                                                                          |
 | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![VU-2.6-GU110-BWR-gray-pcb-01.png](pictures/VU-2.6-GU110-BWR-gray-pcb-01.png)       | `222303-07` (PCB silkscreen / revision); `imagotag` (Brand or vendor name); `RFRTx024G` (PCB silkscreen / revision)                                           |
-| ![VU-2.6-GU110-BWR-gray-pinout-02.png](pictures/VU-2.6-GU110-BWR-gray-pinout-02.png) | `2325` (Date code / lot); `A1360061-00 01` (Flex / FPC part number)                                                                                           |
-| ![VU-2.6-GU110-BWR-gray-screen-01.png](pictures/VU-2.6-GU110-BWR-gray-screen-01.png) | `24116-00626` (Panel module / glass ID); `B00D78211J` (Panel module / glass ID); `SE2266JS0C5` (Panel module / glass ID); `SPP1ZV1` (Panel module / glass ID) |
+| ![VU-2.6-GU110-BWR-gray-pcb-01.webp](pictures/VU-2.6-GU110-BWR-gray-pcb-01.webp)       | `222303-07` (PCB silkscreen / revision); `imagotag` (Brand or vendor name); `RFRTx024G` (PCB silkscreen / revision)                                           |
+| ![VU-2.6-GU110-BWR-gray-pinout-02.webp](pictures/VU-2.6-GU110-BWR-gray-pinout-02.webp) | `2325` (Date code / lot); `A1360061-00 01` (Flex / FPC part number)                                                                                           |
+| ![VU-2.6-GU110-BWR-gray-screen-01.webp](pictures/VU-2.6-GU110-BWR-gray-screen-01.webp) | `24116-00626` (Panel module / glass ID); `B00D78211J` (Panel module / glass ID); `SE2266JS0C5` (Panel module / glass ID); `SPP1ZV1` (Panel module / glass ID) |
 
 ## Photos
 
 ### Front
 
-![VU 2.6 GU110 BWR black front 01](pictures/VU-2.6-GU110-BWR-black-front-01.png)
+![VU 2.6 GU110 BWR black front 01](pictures/VU-2.6-GU110-BWR-black-front-01.webp)
 
 ### Open
 
-![VU 2.6 GU110 BWR black open 01](pictures/VU-2.6-GU110-BWR-black-open-01.png)
+![VU 2.6 GU110 BWR black open 01](pictures/VU-2.6-GU110-BWR-black-open-01.webp)
 
-![VU 2.6 GU110 BWR gray open 01](pictures/VU-2.6-GU110-BWR-gray-open-01.png)
+![VU 2.6 GU110 BWR gray open 01](pictures/VU-2.6-GU110-BWR-gray-open-01.webp)
 
-![VU 2.6 GU110 BWR gray open 02](pictures/VU-2.6-GU110-BWR-gray-open-02.png)
+![VU 2.6 GU110 BWR gray open 02](pictures/VU-2.6-GU110-BWR-gray-open-02.webp)
 
 ### Battery
 
-![VU 2.6 GU110 BWR black battery 01](pictures/VU-2.6-GU110-BWR-black-battery-01.png)
+![VU 2.6 GU110 BWR black battery 01](pictures/VU-2.6-GU110-BWR-black-battery-01.webp)
 
 ### PCB
 
-![VU 2.6 GU110 BWR gray pcb 01](pictures/VU-2.6-GU110-BWR-gray-pcb-01.png)
+![VU 2.6 GU110 BWR gray pcb 01](pictures/VU-2.6-GU110-BWR-gray-pcb-01.webp)
 
 ### Pinout
 
-![VU 2.6 GU110 BWR gray pinout 01](pictures/VU-2.6-GU110-BWR-gray-pinout-01.png)
+![VU 2.6 GU110 BWR gray pinout 01](pictures/VU-2.6-GU110-BWR-gray-pinout-01.webp)
 
-![VU 2.6 GU110 BWR gray pinout 02](pictures/VU-2.6-GU110-BWR-gray-pinout-02.png)
+![VU 2.6 GU110 BWR gray pinout 02](pictures/VU-2.6-GU110-BWR-gray-pinout-02.webp)
 
 ### Screen
 
-![VU 2.6 GU110 BWR gray screen 01](pictures/VU-2.6-GU110-BWR-gray-screen-01.png)
+![VU 2.6 GU110 BWR gray screen 01](pictures/VU-2.6-GU110-BWR-gray-screen-01.webp)
 
-![VU 2.6 GU110 BWR gray screen 02](pictures/VU-2.6-GU110-BWR-gray-screen-02.png)
+![VU 2.6 GU110 BWR gray screen 02](pictures/VU-2.6-GU110-BWR-gray-screen-02.webp)
 
-![VU 2.6 GU110 BWR gray screen 03](pictures/VU-2.6-GU110-BWR-gray-screen-03.png)
+![VU 2.6 GU110 BWR gray screen 03](pictures/VU-2.6-GU110-BWR-gray-screen-03.webp)

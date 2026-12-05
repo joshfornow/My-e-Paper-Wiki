@@ -2,7 +2,7 @@
 
 SES-imagotag / **Vusion** 5.9" class tag, gray housing.
 
-![Front](pictures/VU-5.9-GU110-BWR-gray-front-01.png)
+![Front](pictures/VU-5.9-GU110-BWR-gray-front-01.webp)
 
 ## Identity
 
@@ -45,49 +45,49 @@ See [code/panel.ino](code/panel.ino).
 
 | Photo                                                                              | Extracted references                                                                                                                                                                                                                                                                                               |
 | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ![VU-5.9-GU110-BWR-gray-back-01.png](pictures/VU-5.9-GU110-BWR-gray-back-01.png)   | `EDG3-0590-A` (ESL tag model / SKU); `FCC ID: 2ACQM-EDG3-0590-A` (FCC / IC / CE / UKCA text); `IC: 12154A-EDG30590A` (FCC / IC / CE / UKCA text); `ses imagotag` (Brand or vendor name); `VUSION 5.9 BWR GU110` (ESL tag model / SKU)                                                                              |
-| ![VU-5.9-GU110-BWR-gray-label-01.png](pictures/VU-5.9-GU110-BWR-gray-label-01.png) | `2349` (Date code / lot); `24116-00914` (Panel module / glass ID); `94V-0` (FCC / IC / CE / UKCA text); `A1360117-00 02` (Flex / FPC part number); `E528827 MBHT01` (Flex / FPC part number); `SE2581JS0G1` (Panel module / glass ID); `SPP2AB1` (Panel module / glass ID); `U00E190CTF` (Panel module / glass ID) |
-| ![VU-5.9-GU110-BWR-gray-pcb-01.png](pictures/VU-5.9-GU110-BWR-gray-pcb-01.png)     | `FG22 C121GG C02200 2330` (Date code / lot); `imagotag` (Brand or vendor name); `RFRRx035B` (PCB silkscreen / revision)                                                                                                                                                                                            |
+| ![VU-5.9-GU110-BWR-gray-back-01.webp](pictures/VU-5.9-GU110-BWR-gray-back-01.webp)   | `EDG3-0590-A` (ESL tag model / SKU); `FCC ID: 2ACQM-EDG3-0590-A` (FCC / IC / CE / UKCA text); `IC: 12154A-EDG30590A` (FCC / IC / CE / UKCA text); `ses imagotag` (Brand or vendor name); `VUSION 5.9 BWR GU110` (ESL tag model / SKU)                                                                              |
+| ![VU-5.9-GU110-BWR-gray-label-01.webp](pictures/VU-5.9-GU110-BWR-gray-label-01.webp) | `2349` (Date code / lot); `24116-00914` (Panel module / glass ID); `94V-0` (FCC / IC / CE / UKCA text); `A1360117-00 02` (Flex / FPC part number); `E528827 MBHT01` (Flex / FPC part number); `SE2581JS0G1` (Panel module / glass ID); `SPP2AB1` (Panel module / glass ID); `U00E190CTF` (Panel module / glass ID) |
+| ![VU-5.9-GU110-BWR-gray-pcb-01.webp](pictures/VU-5.9-GU110-BWR-gray-pcb-01.webp)     | `FG22 C121GG C02200 2330` (Date code / lot); `imagotag` (Brand or vendor name); `RFRRx035B` (PCB silkscreen / revision)                                                                                                                                                                                            |
 
 ## Photos
 
 ### Front
 
-![VU 5.9 GU110 BWR gray front 01](pictures/VU-5.9-GU110-BWR-gray-front-01.png)
+![VU 5.9 GU110 BWR gray front 01](pictures/VU-5.9-GU110-BWR-gray-front-01.webp)
 
 ### Back
 
-![VU 5.9 GU110 BWR gray back 01](pictures/VU-5.9-GU110-BWR-gray-back-01.png)
+![VU 5.9 GU110 BWR gray back 01](pictures/VU-5.9-GU110-BWR-gray-back-01.webp)
 
 ### Label
 
-![VU 5.9 GU110 BWR gray label 01](pictures/VU-5.9-GU110-BWR-gray-label-01.png)
+![VU 5.9 GU110 BWR gray label 01](pictures/VU-5.9-GU110-BWR-gray-label-01.webp)
 
 ### Open
 
-![VU 5.9 GU110 BWR gray open 01](pictures/VU-5.9-GU110-BWR-gray-open-01.png)
+![VU 5.9 GU110 BWR gray open 01](pictures/VU-5.9-GU110-BWR-gray-open-01.webp)
 
 ### Battery
 
-![VU 5.9 GU110 BWR gray battery 01](pictures/VU-5.9-GU110-BWR-gray-battery-01.png)
+![VU 5.9 GU110 BWR gray battery 01](pictures/VU-5.9-GU110-BWR-gray-battery-01.webp)
 
-![VU 5.9 GU110 BWR gray battery 02](pictures/VU-5.9-GU110-BWR-gray-battery-02.png)
+![VU 5.9 GU110 BWR gray battery 02](pictures/VU-5.9-GU110-BWR-gray-battery-02.webp)
 
 ### PCB
 
-![VU 5.9 GU110 BWR gray pcb 01](pictures/VU-5.9-GU110-BWR-gray-pcb-01.png)
+![VU 5.9 GU110 BWR gray pcb 01](pictures/VU-5.9-GU110-BWR-gray-pcb-01.webp)
 
 ### Pinout
 
-![VU 5.9 GU110 BWR gray pinout 01](pictures/VU-5.9-GU110-BWR-gray-pinout-01.png)
+![VU 5.9 GU110 BWR gray pinout 01](pictures/VU-5.9-GU110-BWR-gray-pinout-01.webp)
 
 ### Screen
 
-![VU 5.9 GU110 BWR gray screen 01](pictures/VU-5.9-GU110-BWR-gray-screen-01.png)
+![VU 5.9 GU110 BWR gray screen 01](pictures/VU-5.9-GU110-BWR-gray-screen-01.webp)
 
-![VU 5.9 GU110 BWR gray screen 02](pictures/VU-5.9-GU110-BWR-gray-screen-02.png)
+![VU 5.9 GU110 BWR gray screen 02](pictures/VU-5.9-GU110-BWR-gray-screen-02.webp)
 
-![VU 5.9 GU110 BWR gray screen 03](pictures/VU-5.9-GU110-BWR-gray-screen-03.png)
+![VU 5.9 GU110 BWR gray screen 03](pictures/VU-5.9-GU110-BWR-gray-screen-03.webp)
 
 ## Acknowledgements
 

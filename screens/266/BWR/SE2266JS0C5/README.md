@@ -1,6 +1,6 @@
 # SE2266JS0C5
 
-![Panel](pictures/VU-2.6-GU110-BWR-gray-screen-01.png)
+![Panel](pictures/VU-2.6-GU110-BWR-gray-screen-01.webp)
 
 Pervasive **2.66"** panel, **296×152** BWR (native 152×296, rotation 3).
 
@@ -21,7 +21,7 @@ Pervasive vendor GxEPD2 fork required.
 
 | Tag | Panel source |
 | --- | --- |
-| [![VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.png)](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.md) | [VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.md) |
+| [![VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.webp)](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.md) | [VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.md) |
 
 Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/code/panel.ino).
 
@@ -29,16 +29,16 @@ Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BW
 
 | Photo                                                                                | Extracted references                                                                                                                                         |
 | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ![VU-2.6-GU110-BWR-gray-screen-01.png](pictures/VU-2.6-GU110-BWR-gray-screen-01.png) | `24116-00626` (Panel module / glass ID); `B00D78211J` (Panel module / glass ID); `SE2266JS0C5` (Flex / FPC part number); `SPP1ZV1` (Panel module / glass ID) |
+| ![VU-2.6-GU110-BWR-gray-screen-01.webp](pictures/VU-2.6-GU110-BWR-gray-screen-01.webp) | `24116-00626` (Panel module / glass ID); `B00D78211J` (Panel module / glass ID); `SE2266JS0C5` (Flex / FPC part number); `SPP1ZV1` (Panel module / glass ID) |
 
 ## Panel photos
 
 
-![VU-2.6-GU110-BWR-gray-screen-01](pictures/VU-2.6-GU110-BWR-gray-screen-01.png)
+![VU-2.6-GU110-BWR-gray-screen-01](pictures/VU-2.6-GU110-BWR-gray-screen-01.webp)
 
-![VU-2.6-GU110-BWR-gray-screen-02](pictures/VU-2.6-GU110-BWR-gray-screen-02.png)
+![VU-2.6-GU110-BWR-gray-screen-02](pictures/VU-2.6-GU110-BWR-gray-screen-02.webp)
 
-![VU-2.6-GU110-BWR-gray-screen-03](pictures/VU-2.6-GU110-BWR-gray-screen-03.png)
+![VU-2.6-GU110-BWR-gray-screen-03](pictures/VU-2.6-GU110-BWR-gray-screen-03.webp)
 
 ## Acknowledgements
 

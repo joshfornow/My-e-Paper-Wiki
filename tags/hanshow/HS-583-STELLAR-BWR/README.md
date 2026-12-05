@@ -2,7 +2,7 @@
 
 Hanshow **Stellar** 5.83", white housing.
 
-![Front](pictures/HS-583-STELLAR-BWR-white-front-01.png)
+![Front](pictures/HS-583-STELLAR-BWR-white-front-01.webp)
 
 ## Identity
 
@@ -45,36 +45,36 @@ See [code/panel.ino](code/panel.ino).
 
 | Photo                                                                                      | Extracted references                                                                                                                                                                                                                                                                                                                                                                       |
 | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ![HS-583-STELLAR-BWR-white-back-01.png](pictures/HS-583-STELLAR-BWR-white-back-01.png)     | `014217` (Date code / lot); `E31HA` (Date code / lot); `Hanshow` (Brand or vendor name); `MODEL: Stellar-XXL3N@` (ESL tag model / SKU)                                                                                                                                                                                                                                                     |
-| ![HS-583-STELLAR-BWR-white-pinout-01.png](pictures/HS-583-STELLAR-BWR-white-pinout-01.png) | `014217` (Date code / lot); `E31HA` (Date code / lot); `Hanshow` (Brand or vendor name); `MODEL: Stellar-XXL3N@` (ESL tag model / SKU)                                                                                                                                                                                                                                                     |
-| ![HS-583-STELLAR-BWR-white-pinout-02.png](pictures/HS-583-STELLAR-BWR-white-pinout-02.png) | `22H059-PU5` (Date code / lot); `C8T6` (MCU / radio module marking); `E302652` (PCB silkscreen / revision); `EGF698` (MCU / radio module marking); `F1KET48A` (Date code / lot); `FX-1` (PCB silkscreen / revision); `HE583A04A1` (Flex / FPC part number); `HSEL5_05_83M_11` (PCB silkscreen / revision); `TLSR8258` (PCB silkscreen / revision); `ZTAK2123` (MCU / radio module marking) |
-| ![HS-583-STELLAR-BWR-white-screen-01.png](pictures/HS-583-STELLAR-BWR-white-screen-01.png) | `DEN/2021.11.11` (Date code / lot); `HINK-E0583A01-A1` (Panel module / glass ID)                                                                                                                                                                                                                                                                                                           |
+| ![HS-583-STELLAR-BWR-white-back-01.webp](pictures/HS-583-STELLAR-BWR-white-back-01.webp)     | `014217` (Date code / lot); `E31HA` (Date code / lot); `Hanshow` (Brand or vendor name); `MODEL: Stellar-XXL3N@` (ESL tag model / SKU)                                                                                                                                                                                                                                                     |
+| ![HS-583-STELLAR-BWR-white-pinout-01.webp](pictures/HS-583-STELLAR-BWR-white-pinout-01.webp) | `014217` (Date code / lot); `E31HA` (Date code / lot); `Hanshow` (Brand or vendor name); `MODEL: Stellar-XXL3N@` (ESL tag model / SKU)                                                                                                                                                                                                                                                     |
+| ![HS-583-STELLAR-BWR-white-pinout-02.webp](pictures/HS-583-STELLAR-BWR-white-pinout-02.webp) | `22H059-PU5` (Date code / lot); `C8T6` (MCU / radio module marking); `E302652` (PCB silkscreen / revision); `EGF698` (MCU / radio module marking); `F1KET48A` (Date code / lot); `FX-1` (PCB silkscreen / revision); `HE583A04A1` (Flex / FPC part number); `HSEL5_05_83M_11` (PCB silkscreen / revision); `TLSR8258` (PCB silkscreen / revision); `ZTAK2123` (MCU / radio module marking) |
+| ![HS-583-STELLAR-BWR-white-screen-01.webp](pictures/HS-583-STELLAR-BWR-white-screen-01.webp) | `DEN/2021.11.11` (Date code / lot); `HINK-E0583A01-A1` (Panel module / glass ID)                                                                                                                                                                                                                                                                                                           |
 
 ## Photos
 
 ### Front
 
-![HS 583 STELLAR BWR white front 01](pictures/HS-583-STELLAR-BWR-white-front-01.png)
+![HS 583 STELLAR BWR white front 01](pictures/HS-583-STELLAR-BWR-white-front-01.webp)
 
 ### Back
 
-![HS 583 STELLAR BWR white back 01](pictures/HS-583-STELLAR-BWR-white-back-01.png)
+![HS 583 STELLAR BWR white back 01](pictures/HS-583-STELLAR-BWR-white-back-01.webp)
 
 ### Open
 
-![HS 583 STELLAR BWR white open 01](pictures/HS-583-STELLAR-BWR-white-open-01.png)
+![HS 583 STELLAR BWR white open 01](pictures/HS-583-STELLAR-BWR-white-open-01.webp)
 
-![HS 583 STELLAR BWR white open 02](pictures/HS-583-STELLAR-BWR-white-open-02.png)
+![HS 583 STELLAR BWR white open 02](pictures/HS-583-STELLAR-BWR-white-open-02.webp)
 
 ### Pinout
 
-![HS 583 STELLAR BWR white pinout 01](pictures/HS-583-STELLAR-BWR-white-pinout-01.png)
+![HS 583 STELLAR BWR white pinout 01](pictures/HS-583-STELLAR-BWR-white-pinout-01.webp)
 
-![HS 583 STELLAR BWR white pinout 02](pictures/HS-583-STELLAR-BWR-white-pinout-02.png)
+![HS 583 STELLAR BWR white pinout 02](pictures/HS-583-STELLAR-BWR-white-pinout-02.webp)
 
 ### Screen
 
-![HS 583 STELLAR BWR white screen 01](pictures/HS-583-STELLAR-BWR-white-screen-01.png)
+![HS 583 STELLAR BWR white screen 01](pictures/HS-583-STELLAR-BWR-white-screen-01.webp)
 
 ## Compatible third-party firmware
 

@@ -2,7 +2,7 @@
 
 Solum **2.8 BK**, black housing.
 
-![Front](pictures/SL-28-BK-280-BWRY-black-front-01.png)
+![Front](pictures/SL-28-BK-280-BWRY-black-front-01.webp)
 
 ## Identity
 
@@ -50,9 +50,9 @@ See [code/panel.ino](code/panel.ino).
 
 | Photo                                                                                                                                      | Extracted references                                                                                                                                                                                                                                                    |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [![SL-28-BK-280-BWRY-black-back-01.png](pictures/SL-28-BK-280-BWRY-black-back-01.png)](pictures/SL-28-BK-280-BWRY-black-back-01.png)       | `2.8 BK` (ESL tag model / SKU); `EL028R8B4C` (ESL tag model / SKU); `R 217-252486` (FCC / IC / CE / UKCA text); `SOLUM` (Brand or vendor name)                                                                                                                          |
-| [![SL-28-BK-280-BWRY-black-open-02.png](pictures/SL-28-BK-280-BWRY-black-open-02.png)](pictures/SL-28-BK-280-BWRY-black-open-02.png)       | `101908FF` (PCB silkscreen / revision); `DEN 2604` (Date code / lot); `HINK-E0276A01-A0` (Flex / FPC part number); `ML41M050173A` (PCB silkscreen / revision); `NEWTON_CORE+_2.9_R25-04` (PCB silkscreen / revision); `REALTEK RTL8752HJL` (MCU / radio module marking) |
-| [![SL-28-BK-280-BWRY-black-screen-02.png](pictures/SL-28-BK-280-BWRY-black-screen-02.png)](pictures/SL-28-BK-280-BWRY-black-screen-02.png) | `63E080Q22K` (Brand or vendor name); `VE0276A01` (Barcode / serial / MAC)                                                                                                                                                                                               |
+| [![SL-28-BK-280-BWRY-black-back-01.webp](pictures/SL-28-BK-280-BWRY-black-back-01.webp)](pictures/SL-28-BK-280-BWRY-black-back-01.webp)       | `2.8 BK` (ESL tag model / SKU); `EL028R8B4C` (ESL tag model / SKU); `R 217-252486` (FCC / IC / CE / UKCA text); `SOLUM` (Brand or vendor name)                                                                                                                          |
+| [![SL-28-BK-280-BWRY-black-open-02.webp](pictures/SL-28-BK-280-BWRY-black-open-02.webp)](pictures/SL-28-BK-280-BWRY-black-open-02.webp)       | `101908FF` (PCB silkscreen / revision); `DEN 2604` (Date code / lot); `HINK-E0276A01-A0` (Flex / FPC part number); `ML41M050173A` (PCB silkscreen / revision); `NEWTON_CORE+_2.9_R25-04` (PCB silkscreen / revision); `REALTEK RTL8752HJL` (MCU / radio module marking) |
+| [![SL-28-BK-280-BWRY-black-screen-02.webp](pictures/SL-28-BK-280-BWRY-black-screen-02.webp)](pictures/SL-28-BK-280-BWRY-black-screen-02.webp) | `63E080Q22K` (Brand or vendor name); `VE0276A01` (Barcode / serial / MAC)                                                                                                                                                                                               |
 
 <!-- photo-refs:end -->
 
@@ -60,41 +60,41 @@ See [code/panel.ino](code/panel.ino).
 
 ### Front
 
-![SL-28-BK-280-BWRY black front 01](pictures/SL-28-BK-280-BWRY-black-front-01.png)
+![SL-28-BK-280-BWRY black front 01](pictures/SL-28-BK-280-BWRY-black-front-01.webp)
 
 ### Back
 
-![SL-28-BK-280-BWRY black back 01](pictures/SL-28-BK-280-BWRY-black-back-01.png)
+![SL-28-BK-280-BWRY black back 01](pictures/SL-28-BK-280-BWRY-black-back-01.webp)
 
 ### Side
 
-![SL-28-BK-280-BWRY black side 01](pictures/SL-28-BK-280-BWRY-black-side-01.png)
+![SL-28-BK-280-BWRY black side 01](pictures/SL-28-BK-280-BWRY-black-side-01.webp)
 
 ### Open
 
-![SL-28-BK-280-BWRY black open 01](pictures/SL-28-BK-280-BWRY-black-open-01.png)
+![SL-28-BK-280-BWRY black open 01](pictures/SL-28-BK-280-BWRY-black-open-01.webp)
 
-![SL-28-BK-280-BWRY black open 02](pictures/SL-28-BK-280-BWRY-black-open-02.png)
+![SL-28-BK-280-BWRY black open 02](pictures/SL-28-BK-280-BWRY-black-open-02.webp)
 
-![SL-28-BK-280-BWRY black open 03](pictures/SL-28-BK-280-BWRY-black-open-03.png)
+![SL-28-BK-280-BWRY black open 03](pictures/SL-28-BK-280-BWRY-black-open-03.webp)
 
 ### Battery
 
-![SL-28-BK-280-BWRY black battery 01](pictures/SL-28-BK-280-BWRY-black-battery-01.png)
+![SL-28-BK-280-BWRY black battery 01](pictures/SL-28-BK-280-BWRY-black-battery-01.webp)
 
 ### PCB
 
-![SL-28-BK-280-BWRY black pcb 01](pictures/SL-28-BK-280-BWRY-black-pcb-01.png)
+![SL-28-BK-280-BWRY black pcb 01](pictures/SL-28-BK-280-BWRY-black-pcb-01.webp)
 
 ### Pinout
 
-![SL-28-BK-280-BWRY black pinout 01](pictures/SL-28-BK-280-BWRY-black-pinout-01.png)
+![SL-28-BK-280-BWRY black pinout 01](pictures/SL-28-BK-280-BWRY-black-pinout-01.webp)
 
 ### Screen
 
-![SL-28-BK-280-BWRY black screen 01](pictures/SL-28-BK-280-BWRY-black-screen-01.png)
+![SL-28-BK-280-BWRY black screen 01](pictures/SL-28-BK-280-BWRY-black-screen-01.webp)
 
-![SL-28-BK-280-BWRY black screen 02](pictures/SL-28-BK-280-BWRY-black-screen-02.png)
+![SL-28-BK-280-BWRY black screen 02](pictures/SL-28-BK-280-BWRY-black-screen-02.webp)
 
 ## Compatible third-party firmware
 

@@ -2,7 +2,7 @@
 
 Hanshow **Nebular-290R-N**, black housing. Panel matches the [FPC5715](../../../screens/290/BWR/FPC5715/README.md) flex used on Nebular 2.9" tags.
 
-![Front](pictures/HS-290-NEBULAR-BWR-black-front-01.png)
+![Front](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)
 
 ## Identity
 
@@ -20,18 +20,18 @@ Details in [doc/references.md](doc/references.md).
 
 | Photo                                                                                    | Extracted references                                                                                                                                                                             |
 | ---------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| ![HS-290-NEBULAR-BWR-black-back-01.png](pictures/HS-290-NEBULAR-BWR-black-back-01.png)   | `132311` (Date code / lot); `FCC ID: 2AYMM-NEBULAR-213K` (FCC / IC / CE / UKCA text); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-290R-N` (ESL tag model / SKU) |
-| ![HS-290-NEBULAR-BWR-black-front-01.png](pictures/HS-290-NEBULAR-BWR-black-front-01.png) | `384 x 168` (Other useful string); `BWR` (Other useful string)                                                                                                                                   |
+| ![HS-290-NEBULAR-BWR-black-back-01.webp](pictures/HS-290-NEBULAR-BWR-black-back-01.webp)   | `132311` (Date code / lot); `FCC ID: 2AYMM-NEBULAR-213K` (FCC / IC / CE / UKCA text); `Hanshow` (Brand or vendor name); `nebular` (Brand or vendor name); `Nebular-290R-N` (ESL tag model / SKU) |
+| ![HS-290-NEBULAR-BWR-black-front-01.webp](pictures/HS-290-NEBULAR-BWR-black-front-01.webp) | `384 x 168` (Other useful string); `BWR` (Other useful string)                                                                                                                                   |
 
 ## Photos
 
 ### Front
 
-![HS 290 NEBULAR BWR black front 01](pictures/HS-290-NEBULAR-BWR-black-front-01.png)
+![HS 290 NEBULAR BWR black front 01](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)
 
 ### Back
 
-![HS 290 NEBULAR BWR black back 01](pictures/HS-290-NEBULAR-BWR-black-back-01.png)
+![HS 290 NEBULAR BWR black back 01](pictures/HS-290-NEBULAR-BWR-black-back-01.webp)
 
 ## Compatible third-party firmware
 

@@ -1,6 +1,6 @@
 # FPC5715
 
-![Panel](pictures/HS-290-NEBULAR-BWR-black-front-01.png)
+![Panel](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)
 
 Three-color **2.9"** class panel (BWR). Flex **FPC5715**. Bench pattern on [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) reads **384×168**.
 
@@ -19,8 +19,8 @@ No code example yet.
 
 | Tag                                                                                                                                                                        | Panel source                                                                |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [![HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.png)](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) | [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) |
+| [![HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) | [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/README.md) |
 
 ## Panel photos
 
-![HS-290-NEBULAR-BWR-black-front-01](pictures/HS-290-NEBULAR-BWR-black-front-01.png)
+![HS-290-NEBULAR-BWR-black-front-01](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)

@@ -1,6 +1,6 @@
 # SE2581JS0G1
 
-![Panel](pictures/VU-5.9-GU110-BWR-gray-screen-01.png)
+![Panel](pictures/VU-5.9-GU110-BWR-gray-screen-01.webp)
 
 Pervasive **5.81"** panel, **256×720** BWR.
 
@@ -22,7 +22,7 @@ Pervasive vendor library.
 
 | Tag                                                                                                                    | Panel source                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| ![VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.png) | [VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/README.md) |
+| ![VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | [VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/README.md) |
 
 Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/code/panel.ino).
 
@@ -30,12 +30,12 @@ Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BW
 
 | Photo                                                                                | Extracted references                                                                                                                                          |
 | ------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![VU-5.9-GU110-BWR-gray-screen-02.png](pictures/VU-5.9-GU110-BWR-gray-screen-02.png) | `24116-00914` (Panel module / glass ID); `SE2581JS0G1` (Panel module / glass ID); `SPP2AB1` (Panel module / glass ID); `U00E190CTF` (Panel module / glass ID) |
+| ![VU-5.9-GU110-BWR-gray-screen-02.webp](pictures/VU-5.9-GU110-BWR-gray-screen-02.webp) | `24116-00914` (Panel module / glass ID); `SE2581JS0G1` (Panel module / glass ID); `SPP2AB1` (Panel module / glass ID); `U00E190CTF` (Panel module / glass ID) |
 
 ## Panel photos
 
-![VU-5.9-GU110-BWR-gray-screen-01](pictures/VU-5.9-GU110-BWR-gray-screen-01.png)
+![VU-5.9-GU110-BWR-gray-screen-01](pictures/VU-5.9-GU110-BWR-gray-screen-01.webp)
 
-![VU-5.9-GU110-BWR-gray-screen-02](pictures/VU-5.9-GU110-BWR-gray-screen-02.png)
+![VU-5.9-GU110-BWR-gray-screen-02](pictures/VU-5.9-GU110-BWR-gray-screen-02.webp)
 
-![VU-5.9-GU110-BWR-gray-screen-03](pictures/VU-5.9-GU110-BWR-gray-screen-03.png)
+![VU-5.9-GU110-BWR-gray-screen-03](pictures/VU-5.9-GU110-BWR-gray-screen-03.webp)

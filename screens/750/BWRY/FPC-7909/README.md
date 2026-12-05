@@ -1,6 +1,6 @@
 # FPC-7909
 
-![Panel](pictures/SL-75-BK-750-BWRY-black-screen-01.png)
+![Panel](pictures/SL-75-BK-750-BWRY-black-screen-01.webp)
 
 Four-color **7.5"** panel, 800×480. Flex **FPC-7909**.
 
@@ -22,14 +22,14 @@ Four-color **7.5"** panel, 800×480. Flex **FPC-7909**.
 
 | Tag                                                                                                          | Panel source                                                            |
 | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
-| ![SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/pictures/SL-75-BK-750-BWRY-black-front-01.png) | [SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/README.md) |
+| ![SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/pictures/SL-75-BK-750-BWRY-black-front-01.webp) | [SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/README.md) |
 
 Example sketch: [panel.ino](../../../../tags/solum/SL-75-BK-750-BWRY/code/panel.ino).
 
 ## Panel photos
 
-![SL-75-BK-750-BWRY-black-screen-01](pictures/SL-75-BK-750-BWRY-black-screen-01.png)
+![SL-75-BK-750-BWRY-black-screen-01](pictures/SL-75-BK-750-BWRY-black-screen-01.webp)
 
-![SL-75-BK-750-BWRY-black-screen-02](pictures/SL-75-BK-750-BWRY-black-screen-02.png)
+![SL-75-BK-750-BWRY-black-screen-02](pictures/SL-75-BK-750-BWRY-black-screen-02.webp)
 
-![SL-75-BK-750-BWRY-black-screen-03](pictures/SL-75-BK-750-BWRY-black-screen-03.png)
+![SL-75-BK-750-BWRY-black-screen-03](pictures/SL-75-BK-750-BWRY-black-screen-03.webp)

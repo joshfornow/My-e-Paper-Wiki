@@ -2,7 +2,7 @@
 
 Solum **Newton Pro 6.1" BWRY Normal**, black housing.
 
-![Front](pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.png)
+![Front](pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp)
 
 ## Identity
 
@@ -48,56 +48,56 @@ See [code/panel.ino](code/panel.ino).
 
 | Photo                                                                                              | Extracted references                                                                                                                                                                                                                                       |
 | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![SL-NEWTON-PRO-610-BWRY-black-back-01.png](pictures/SL-NEWTON-PRO-610-BWRY-black-back-01.png)     | `6.1 BK` (ESL tag model / SKU); `MODEL : EL061H6B4A` (ESL tag model / SKU); `R 217-241338` (FCC / IC / CE / UKCA text); `SOLUM` (Brand or vendor name)                                                                                                     |
-| ![SL-NEWTON-PRO-610-BWRY-black-front-01.png](pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.png)   | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
-| ![SL-NEWTON-PRO-610-BWRY-black-front-02.png](pictures/SL-NEWTON-PRO-610-BWRY-black-front-02.png)   | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
-| ![SL-NEWTON-PRO-610-BWRY-black-open-01.png](pictures/SL-NEWTON-PRO-610-BWRY-black-open-01.png)     | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
-| ![SL-NEWTON-PRO-610-BWRY-black-open-02.png](pictures/SL-NEWTON-PRO-610-BWRY-black-open-02.png)     | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
-| ![SL-NEWTON-PRO-610-BWRY-black-pinout-03.png](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-03.png) | `2024.08.07` (Date code / lot); `2616` (Date code / lot); `94V-0 SG1-H` (Other useful string); `E351205` (PCB silkscreen / revision); `FPC-8629` (Flex / FPC part number); `PRO_NRF_6.0/6.1_4C R05` (PCB silkscreen / revision)                            |
-| ![SL-NEWTON-PRO-610-BWRY-black-screen-02.png](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.png) | `25BF11023701990` (Barcode / serial / MAC); `DEP60583RYF65CF25HP-S0` (Panel module / glass ID); `N2511P1J355-84-P020T-1` (Panel module / glass ID)                                                                                                         |
-| ![SL-NEWTON-PRO-610-BWRY-black-screen-03.png](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.png) | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
+| ![SL-NEWTON-PRO-610-BWRY-black-back-01.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-back-01.webp)     | `6.1 BK` (ESL tag model / SKU); `MODEL : EL061H6B4A` (ESL tag model / SKU); `R 217-241338` (FCC / IC / CE / UKCA text); `SOLUM` (Brand or vendor name)                                                                                                     |
+| ![SL-NEWTON-PRO-610-BWRY-black-front-01.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp)   | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
+| ![SL-NEWTON-PRO-610-BWRY-black-front-02.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-front-02.webp)   | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
+| ![SL-NEWTON-PRO-610-BWRY-black-open-01.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-open-01.webp)     | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
+| ![SL-NEWTON-PRO-610-BWRY-black-open-02.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-open-02.webp)     | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
+| ![SL-NEWTON-PRO-610-BWRY-black-pinout-03.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-03.webp) | `2024.08.07` (Date code / lot); `2616` (Date code / lot); `94V-0 SG1-H` (Other useful string); `E351205` (PCB silkscreen / revision); `FPC-8629` (Flex / FPC part number); `PRO_NRF_6.0/6.1_4C R05` (PCB silkscreen / revision)                            |
+| ![SL-NEWTON-PRO-610-BWRY-black-screen-02.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp) | `25BF11023701990` (Barcode / serial / MAC); `DEP60583RYF65CF25HP-S0` (Panel module / glass ID); `N2511P1J355-84-P020T-1` (Panel module / glass ID)                                                                                                         |
+| ![SL-NEWTON-PRO-610-BWRY-black-screen-03.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.webp) | `FCC ID: 2AFWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A` (FCC / IC / CE / UKCA text); `Rating: 3V 0.1A` (Other useful string) |
 
 ## Photos
 
 ### Front
 
-![SL-NEWTON-PRO-610-BWRY black front 01](pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.png)
+![SL-NEWTON-PRO-610-BWRY black front 01](pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp)
 
-![SL-NEWTON-PRO-610-BWRY black front 02](pictures/SL-NEWTON-PRO-610-BWRY-black-front-02.png)
+![SL-NEWTON-PRO-610-BWRY black front 02](pictures/SL-NEWTON-PRO-610-BWRY-black-front-02.webp)
 
 ### Back
 
-![SL-NEWTON-PRO-610-BWRY black back 01](pictures/SL-NEWTON-PRO-610-BWRY-black-back-01.png)
+![SL-NEWTON-PRO-610-BWRY black back 01](pictures/SL-NEWTON-PRO-610-BWRY-black-back-01.webp)
 
 ### Open
 
-![SL-NEWTON-PRO-610-BWRY black open 01](pictures/SL-NEWTON-PRO-610-BWRY-black-open-01.png)
+![SL-NEWTON-PRO-610-BWRY black open 01](pictures/SL-NEWTON-PRO-610-BWRY-black-open-01.webp)
 
-![SL-NEWTON-PRO-610-BWRY black open 02](pictures/SL-NEWTON-PRO-610-BWRY-black-open-02.png)
+![SL-NEWTON-PRO-610-BWRY black open 02](pictures/SL-NEWTON-PRO-610-BWRY-black-open-02.webp)
 
 ### Battery
 
-![SL-NEWTON-PRO-610-BWRY black battery 01](pictures/SL-NEWTON-PRO-610-BWRY-black-battery-01.png)
+![SL-NEWTON-PRO-610-BWRY black battery 01](pictures/SL-NEWTON-PRO-610-BWRY-black-battery-01.webp)
 
-![SL-NEWTON-PRO-610-BWRY black battery 02](pictures/SL-NEWTON-PRO-610-BWRY-black-battery-02.png)
+![SL-NEWTON-PRO-610-BWRY black battery 02](pictures/SL-NEWTON-PRO-610-BWRY-black-battery-02.webp)
 
 ### PCB
 
-![SL-NEWTON-PRO-610-BWRY black pcb 01](pictures/SL-NEWTON-PRO-610-BWRY-black-pcb-01.png)
+![SL-NEWTON-PRO-610-BWRY black pcb 01](pictures/SL-NEWTON-PRO-610-BWRY-black-pcb-01.webp)
 
 ### Pinout
 
-![SL-NEWTON-PRO-610-BWRY black pinout 01](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-01.png)
+![SL-NEWTON-PRO-610-BWRY black pinout 01](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-01.webp)
 
-![SL-NEWTON-PRO-610-BWRY black pinout 02](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-02.png)
+![SL-NEWTON-PRO-610-BWRY black pinout 02](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-02.webp)
 
-![SL-NEWTON-PRO-610-BWRY black pinout 03](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-03.png)
+![SL-NEWTON-PRO-610-BWRY black pinout 03](pictures/SL-NEWTON-PRO-610-BWRY-black-pinout-03.webp)
 
 ### Screen
 
-![SL-NEWTON-PRO-610-BWRY black screen 02](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.png)
+![SL-NEWTON-PRO-610-BWRY black screen 02](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp)
 
-![SL-NEWTON-PRO-610-BWRY black screen 03](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.png)
+![SL-NEWTON-PRO-610-BWRY black screen 03](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.webp)
 
 ## Compatible third-party firmware
 

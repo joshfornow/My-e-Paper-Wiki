@@ -1,6 +1,6 @@
 # KEGM028002E02-J661
 
-![Panel](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.png)
+![Panel](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)
 
 Four-color **2.8"** class panel from Hanshow Polaris Pro-280Q-N.
 
@@ -20,7 +20,7 @@ TBD.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.png)](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) | [HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) |
+| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) | [HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) |
 
 <!-- photo-refs:start -->
 
@@ -28,7 +28,7 @@ TBD.
 
 | Photo | Extracted references |
 | --- | --- |
-| [![HS-290-POLARIS-PRO-BWRY-white-screen-01.png](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.png)](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.png) | `KEGM028002E02-J661` (Panel module / glass ID); `P280031-Q080-5A57-H` (Panel module / glass ID) |
+| [![HS-290-POLARIS-PRO-BWRY-white-screen-01.webp](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp) | `KEGM028002E02-J661` (Panel module / glass ID); `P280031-Q080-5A57-H` (Panel module / glass ID) |
 
 <!-- photo-refs:end -->
 
@@ -36,6 +36,6 @@ TBD.
 ## Panel photos
 
 
-![HS-290-POLARIS-PRO-BWRY-white-screen-01](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.png)
+![HS-290-POLARIS-PRO-BWRY-white-screen-01](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)
 
-![HS-290-POLARIS-PRO-BWRY-white-pinout-02](pictures/HS-290-POLARIS-PRO-BWRY-white-pinout-02.png)
+![HS-290-POLARIS-PRO-BWRY-white-pinout-02](pictures/HS-290-POLARIS-PRO-BWRY-white-pinout-02.webp)

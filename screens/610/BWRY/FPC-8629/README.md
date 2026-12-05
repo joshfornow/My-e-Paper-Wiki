@@ -1,6 +1,6 @@
 # FPC-8629
 
-![Panel](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.png)
+![Panel](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp)
 
 Four-color **6.1"** panel, 648×480. Flex **FPC-8629**
 
@@ -23,7 +23,7 @@ Four-color **6.1"** panel, 648×480. Flex **FPC-8629**
 
 | Tag                                                                                                                         | Panel source                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.png) | [SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/README.md) |
+| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/README.md) |
 
 Example sketch: [panel.ino](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
 
@@ -31,11 +31,11 @@ Example sketch: [panel.ino](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/code/p
 
 | Photo                                                                                              | Extracted references                                                                                                                                                                                     |
 | -------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![SL-NEWTON-PRO-610-BWRY-black-screen-02.png](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.png) | `25BF11023701990` (Barcode / serial / MAC); `DEP605832YF65CF25HP-S0` (Panel module / glass ID); `N2511P1J355-84-P020T-1` (Panel module / glass ID)                                                       |
-| ![SL-NEWTON-PRO-610-BWRY-black-screen-03.png](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.png) | `FCC ID: 24FWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A`; `Rating: 3V 0.1A` |
+| ![SL-NEWTON-PRO-610-BWRY-black-screen-02.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp) | `25BF11023701990` (Barcode / serial / MAC); `DEP605832YF65CF25HP-S0` (Panel module / glass ID); `N2511P1J355-84-P020T-1` (Panel module / glass ID)                                                       |
+| ![SL-NEWTON-PRO-610-BWRY-black-screen-03.webp](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.webp) | `FCC ID: 24FWN-EL060H6W4A` (FCC / IC / CE / UKCA text); `IC: 22800-EL060H6W4A` (FCC / IC / CE / UKCA text); `NEWTON PRO 6.1" BWRY Normal` (ESL tag model / SKU); `R-R-SLU-EL060H6W4A`; `Rating: 3V 0.1A` |
 
 ## Panel photos
 
-![SL-NEWTON-PRO-610-BWRY-black-screen-02](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.png)
+![SL-NEWTON-PRO-610-BWRY-black-screen-02](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp)
 
-![SL-NEWTON-PRO-610-BWRY-black-screen-03](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.png)
+![SL-NEWTON-PRO-610-BWRY-black-screen-03](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.webp)
