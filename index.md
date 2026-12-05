@@ -5,32 +5,19 @@ permalink: /
 description: Open database of electronic paper displays, E Ink panels and electronic shelf labels.
 ---
 
-An open, searchable technical database of electronic paper displays and electronic shelf labels.
+A collection of retail tags and e-paper displays.
 
-Find display models, FPC references, manufacturers, screen sizes, resolutions, color palettes and hardware information.
+<div class="home-gallery">
+  <img src="{{ '/pictures/HS-290-NEBULAR-BWR-black-front-01.webp' | relative_url }}" alt="Hanshow Nebular 2.9 inch, black">
+  <img src="{{ '/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp' | relative_url }}" alt="Hanshow Polaris Pro, white">
+  <img src="{{ '/pictures/HS-420-NEBULAR-BWR-black-front-01.webp' | relative_url }}" alt="Hanshow Nebular 4.2 inch, black">
+  <img src="{{ '/pictures/HS-583-NEBULAR-BWR-black-front-01.webp' | relative_url }}" alt="Hanshow Nebular 5.83 inch, black">
+  <img src="{{ '/pictures/VU-2.6-GU110-BWR-black-front-01.webp' | relative_url }}" alt="Vusion 2.6 GU110, black">
+  <img src="{{ '/pictures/VU-5.9-GU110-BWR-gray-front-01.webp' | relative_url }}" alt="Vusion 5.9 GU110, gray">
+</div>
 
-## Explore the database
+I am not affiliated with any brand listed here. This is a shared notebook so others can reuse the **display** if they buy similar tags.
 
-- [Browse all e-paper screens]({{ '/screens/README.html' | relative_url }})
-- [Browse Solum tags]({{ '/tags/solum/README.html' | relative_url }})
-- [Browse Hanshow tags]({{ '/tags/hanshow/README.html' | relative_url }})
-- [Browse Vusion tags]({{ '/tags/vusion-ses_imagotag/README.html' | relative_url }})
-
-## Search by display reference
-
-Find technical information about:
-
-- E Ink display panels
-- Electronic shelf labels (ESL)
-- FPC and flex cable references
-- Display controllers
-- GxEPD2 compatibility
-- Arduino and ESP32 projects
-
-## Contribute
-
-This is an open community database.
-
-Contributions, additional display references, photographs and technical information are welcome.
+Some photos may be blurry or missing, and some revisions may not be listed yet. Open an issue or a pull request if a variant is missing.
 
 [Contribute on GitHub](https://github.com/joshfornow/My-e-Paper-Wiki)
