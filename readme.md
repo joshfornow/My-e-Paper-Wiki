@@ -4,8 +4,8 @@ A collection of retail tags and e-paper displays I've come across.
 
 |                                                                                     |                                                                                               |                                                                                            |
 | ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
-| ![](tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.webp) | ![](tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp) | ![](tags/hanshow/HS-420-NEBULAR-BWR/pictures/HS-420-NEBULAR-BWR-black-front-01.webp)        |
-| ![](tags/hanshow/HS-583-NEBULAR-BWR/pictures/HS-583-NEBULAR-BWR-black-front-01.webp) | ![](tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.webp)   | ![](tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) |
+| ![](pictures/HS-290-NEBULAR-BWR-black-front-01.webp) | ![](pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp) | ![](pictures/HS-420-NEBULAR-BWR-black-front-01.webp)        |
+| ![](pictures/HS-583-NEBULAR-BWR-black-front-01.webp) | ![](pictures/VU-2.6-GU110-BWR-black-front-01.webp)   | ![](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) |
 
 I am not affiliated with any brand/project listed below. I am not an expert, this is a shared notebook so others can reuse the **display** if they buy similar tags.
 
@@ -47,10 +47,10 @@ the-epaper-wiki/
 
 |                                                                                                                 | Brand                                    | Index                                                                    |
 | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
-| ![Solum](tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/README.md](tags/solum/README.md)                             |
-| ![Hanshow](tags/hanshow/HS-583-STELLAR-BWR/pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/README.md](tags/hanshow/README.md)                         |
-| ![SES-imagotag / Vusion](tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/README.md](tags/vusion-ses_imagotag/README.md) |
-| ![Panel](screens/583/BWR/HINK-E0583A01/pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/README.md](screens/README.md)                                   |
+| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/README.md](tags/solum/README.md)                             |
+| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/README.md](tags/hanshow/README.md)                         |
+| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/README.md](tags/vusion-ses_imagotag/README.md) |
+| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/README.md](screens/README.md)                                   |
 
 Panel size folders use a three-digit code (e.g. `280` ≈ 2.8", `583` ≈ 5.83", `581` ≈ 5.81"). Palette codes are `BWR`, `BWRY`, etc.
 
