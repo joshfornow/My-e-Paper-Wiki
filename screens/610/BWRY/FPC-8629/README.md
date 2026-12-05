@@ -30,9 +30,9 @@ Four-color **6.1"** panel, 648×480. Flex **FPC-8629**
 
 | Tag                                                                                                                         | Panel source                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/README.md) |
+| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-NEWTON-PRO-610-BWRY/README.md) |
 
-Example sketch: [panel.ino](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
+Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
 
 ## References from photos
 

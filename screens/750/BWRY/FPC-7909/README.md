@@ -29,9 +29,9 @@ Four-color **7.5"** panel, 800×480. Flex **FPC-7909**.
 
 | Tag                                                                                                          | Panel source                                                            |
 | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
-| ![SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/pictures/SL-75-BK-750-BWRY-black-front-01.webp) | [SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/README.md) |
+| ![SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/pictures/SL-75-BK-750-BWRY-black-front-01.webp) | [SL-75-BK-750-BWRY](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-75-BK-750-BWRY/README.md) |
 
-Example sketch: [panel.ino](../../../../tags/solum/SL-75-BK-750-BWRY/code/panel.ino).
+Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-75-BK-750-BWRY/code/panel.ino).
 
 ## Panel photos
 

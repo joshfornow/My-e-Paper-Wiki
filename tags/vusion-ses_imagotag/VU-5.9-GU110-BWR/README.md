@@ -12,9 +12,9 @@ SES-imagotag / **Vusion** 5.9" class tag, gray housing.
 | Name    | VUSION 5.9 BWR GU110                                                        |
 | Model   | EDG3-0590-A                                                                 |
 | Housing | gray                                                                        |
-| Panel   | [SE2581JS0G1](../../../screens/581/BWR/SE2581JS0G1/README.md), BWR, 256×720 |
+| Panel   | [SE2581JS0G1](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/581/BWR/SE2581JS0G1/README.md), BWR, 256×720 |
 
-Details in [doc/references.md](doc/references.md).
+Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/doc/references.md).
 
 ## Panel
 
@@ -39,7 +39,7 @@ void setup() {
 }
 ```
 
-See [code/panel.ino](code/panel.ino).
+See [code/panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/code/panel.ino).
 
 ## References from photos
 

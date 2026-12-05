@@ -54,10 +54,10 @@ the-epaper-wiki/
 
 |                                                                                                                 | Brand                                    | Index                                                                    |
 | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
-| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/README.md](tags/solum/README.md)                             |
-| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/README.md](tags/hanshow/README.md)                         |
-| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/README.md](tags/vusion-ses_imagotag/README.md) |
-| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/README.md](screens/README.md)                                   |
+| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/README.md)                             |
+| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/README.md)                         |
+| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/vusion-ses_imagotag/README.md) |
+| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/README.md)                                   |
 
 Panel size folders use a three-digit code (e.g. `280` ≈ 2.8", `583` ≈ 5.83", `581` ≈ 5.81"). Palette codes are `BWR`, `BWRY`, etc.
 
@@ -67,13 +67,13 @@ Panel size folders use a three-digit code (e.g. `280` ≈ 2.8", `583` ≈ 5.83",
 
 Contributions are welcome: new tag folders following the same layout, extra photos, corrected markings, confirmed GxEPD2 classes, or third-party **open-source** firmware compatibility notes. Open a PR or issue with photos and probe notes when possible or simply ask if something from your unit is not documented yet.
 
-By contributing, you agree that your original code is under the MIT License and your original text and photographs are under CC BY 4.0, and you confirm that you have the right to submit the material. If a file comes from another project, keep that project's license and say so in the pull request. See [NOTICE.md](NOTICE.md).
+By contributing, you agree that your original code is under the MIT License and your original text and photographs are under CC BY 4.0, and you confirm that you have the right to submit the material. If a file comes from another project, keep that project's license and say so in the pull request. See [NOTICE.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/NOTICE.md).
 
 ---
 
 ## License
 
-Original work in this repository is dual-licensed. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+Original work in this repository is dual-licensed. See [LICENSE](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/LICENSE) and [NOTICE.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/NOTICE.md).
 
 | Material                          | License                                                   |
 | --------------------------------- | --------------------------------------------------------- |

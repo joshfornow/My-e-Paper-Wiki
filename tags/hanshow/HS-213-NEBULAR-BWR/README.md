@@ -12,9 +12,9 @@ Hanshow **Nebular** 2.13" class tag (folder size code `213`). Documented with **
 | Name    | Nebular                                                                  |
 | Model   | Nebular-213R-N                                                           |
 | Housing | black and white                                                          |
-| Panel   | [HINK-E0213A265](../../../screens/213/BWR/HINK-E0213A265/README.md), BWR |
+| Panel   | [HINK-E0213A265](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/213/BWR/HINK-E0213A265/README.md), BWR |
 
-Details in [doc/references.md](doc/references.md).
+Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-213-NEBULAR-BWR/doc/references.md).
 
 ## References from photos
 

@@ -1,6 +1,6 @@
 # Third-party notices
 
-The [LICENSE](LICENSE) file covers **original** material in this repository only.
+The [LICENSE](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/LICENSE) file covers **original** material in this repository only.
 
 - **Original code** (example sketches, `_tools/` scripts): [MIT](https://spdx.org/licenses/MIT.html), unless a file says otherwise.
 - **Original text and photographs**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), unless a file says otherwise.

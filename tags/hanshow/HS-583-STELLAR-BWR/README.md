@@ -12,9 +12,9 @@ Hanshow **Stellar** 5.83", white housing.
 | Name    | Stellar                                                                         |
 | Model   | Stellar-XXL3N@                                                                  |
 | Housing | white                                                                           |
-| Panel   | [HINK-E0583A01](../../../screens/583/BWR/HINK-E0583A01/README.md), BWR, 648×480 |
+| Panel   | [HINK-E0583A01](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/583/BWR/HINK-E0583A01/README.md), BWR, 648×480 |
 
-Details in [doc/references.md](doc/references.md).
+Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-583-STELLAR-BWR/doc/references.md).
 
 ## Panel
 
@@ -39,7 +39,7 @@ void setup() {
 }
 ```
 
-See [code/panel.ino](code/panel.ino).
+See [code/panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-583-STELLAR-BWR/code/panel.ino).
 
 ## References from photos
 

@@ -28,7 +28,7 @@ kramdown:
   hard_wrap: false
 
 relative_links:
-  enabled: true
+  enabled: false
   collections: true
 
 optional_front_matter:
