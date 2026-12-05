@@ -1,3 +1,10 @@
+---
+layout: default
+title: "FPC-8629 - 6.1 inch BWRY E-Paper Display"
+description: "Technical specifications, FPC reference and hardware information for the FPC-8629 6.1 inch four-color e-paper display (648×480)."
+permalink: /screens/610/BWRY/FPC-8629/
+---
+
 # FPC-8629
 
 ![Panel](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp)

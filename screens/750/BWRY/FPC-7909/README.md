@@ -1,3 +1,10 @@
+---
+layout: default
+title: "FPC-7909 - 7.5 inch BWRY E-Paper Display"
+description: "Technical specifications, FPC reference and hardware information for the FPC-7909 7.5 inch four-color e-paper display (800×480)."
+permalink: /screens/750/BWRY/FPC-7909/
+---
+
 # FPC-7909
 
 ![Panel](pictures/SL-75-BK-750-BWRY-black-screen-01.webp)

@@ -1,3 +1,8 @@
+---
+layout: default
+description: "Hanshow electronic shelf labels (Nebular, Stellar, Polaris) and their e-paper panels."
+---
+
 # Hanshow
 
 | Tag                                                                                                     | Product                       | Panel                                                                     |

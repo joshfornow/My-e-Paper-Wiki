@@ -1,3 +1,10 @@
+---
+layout: default
+title: "HINK-E0583A01 - 5.83 inch BWR E-Paper Display"
+description: "Technical specifications, FPC reference and hardware information for the HINK-E0583A01 5.83 inch tri-color e-paper display (648×480)."
+permalink: /screens/583/BWR/HINK-E0583A01/
+---
+
 # HINK-E0583A01
 
 ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)

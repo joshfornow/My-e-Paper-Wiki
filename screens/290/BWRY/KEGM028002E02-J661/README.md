@@ -1,3 +1,10 @@
+---
+layout: default
+title: "KEGM028002E02-J661 - 2.8 inch BWRY E-Paper Display"
+description: "Technical specifications, glass reference and hardware information for the KEGM028002E02-J661 2.8 inch four-color e-paper display."
+permalink: /screens/290/BWRY/KEGM028002E02-J661/
+---
+
 # KEGM028002E02-J661
 
 ![Panel](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)

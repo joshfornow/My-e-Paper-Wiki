@@ -1,3 +1,10 @@
+---
+layout: default
+title: "143302 - 4.2 inch BWR E-Paper Display"
+description: "Technical specifications, controller and hardware information for the 143302 4.2 inch tri-color e-paper display (400×300, UC8276)."
+permalink: /screens/420/BWR/143302/
+---
+
 # 143302
 
 Three-color **4.2"** panel, **400×300**, controller **UC8276**. Hanshow rear code **143302**.

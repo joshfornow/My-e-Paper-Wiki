@@ -1,0 +1,50 @@
+title: "My e-Paper Wiki"
+
+description: >-
+  Open database of e-paper displays and electronic shelf labels.
+  Search display references, FPC numbers, manufacturers,
+  resolutions, sizes and color palettes.
+
+url: "https://joshfornow.github.io"
+baseurl: "/My-e-Paper-Wiki"
+
+lang: en
+
+theme: minima
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
+
+# Repository overview stays on github.com. index.md is the site homepage.
+exclude:
+  - readme.md
+
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+relative_links:
+  enabled: true
+  collections: true
+
+optional_front_matter:
+  enabled: true
+
+titles_from_headings:
+  enabled: true
+  strip_title: true
+  collections: true
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default

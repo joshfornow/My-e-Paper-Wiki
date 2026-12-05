@@ -1,3 +1,8 @@
+---
+layout: default
+description: "Index of e-paper panels by nominal size, color palette, and flex or glass reference."
+---
+
 # Screens
 
 `screens/{nominal_size}/{palette}/{panel-id}/`

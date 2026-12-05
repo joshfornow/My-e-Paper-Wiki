@@ -1,3 +1,10 @@
+---
+layout: default
+title: "HINK-E0213A265 - 2.13 inch BWR E-Paper Display"
+description: "Technical specifications, FPC reference and hardware information for the HINK-E0213A265 2.13 inch tri-color e-paper display."
+permalink: /screens/213/BWR/HINK-E0213A265/
+---
+
 # HINK-E0213A265
 
 ![Panel](pictures/HS-213-NEBULAR-BWR-black-pinout-01.webp)
