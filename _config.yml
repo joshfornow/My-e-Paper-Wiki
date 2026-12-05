@@ -21,10 +21,6 @@ plugins:
   - jekyll-default-layout
   - jekyll-titles-from-headings
 
-# Repository overview stays on github.com. index.md is the site homepage.
-exclude:
-  - readme.md
-
 markdown: kramdown
 
 kramdown:
