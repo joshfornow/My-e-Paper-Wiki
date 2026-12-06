@@ -1,10 +1,3 @@
----
-layout: default
-title: "HINK-E0276A01 - 2.8 inch BWRY E-Paper Display"
-description: "Technical specifications, FPC reference and hardware information for the HINK-E0276A01 2.8 inch four-color e-paper display."
-permalink: /screens/280/BWRY/HINK-E0276A01/
----
-
 # HINK-E0276A01
 
 ![Panel](pictures/SL-28-BK-280-BWRY-black-screen-01.webp)

@@ -1,8 +1,3 @@
----
-layout: default
-description: "Solum Newton electronic shelf labels and their e-paper panels."
----
-
 # Solum
 
 | Tag                                                                                                  | Product               | Model      | Panel                                                           |

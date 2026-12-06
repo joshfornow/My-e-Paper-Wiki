@@ -1,10 +1,3 @@
----
-layout: default
-title: "SE2266JS0C5 - 2.66 inch BWR E-Paper Display"
-description: "Technical specifications, glass reference and hardware information for the SE2266JS0C5 2.66 inch Pervasive BWR e-paper display (296×152)."
-permalink: /screens/266/BWR/SE2266JS0C5/
----
-
 # SE2266JS0C5
 
 ![Panel](pictures/VU-2.6-GU110-BWR-gray-screen-01.webp)

@@ -41,6 +41,11 @@ titles_from_headings:
 
 defaults:
   - scope:
+      path: "readme.md"
+    values:
+      layout: home
+      permalink: /
+  - scope:
       path: ""
     values:
       layout: default

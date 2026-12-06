@@ -1,10 +1,3 @@
----
-layout: home
-title: My e-Paper Wiki
-permalink: /
-description: Open database of electronic paper displays, E Ink panels and electronic shelf labels.
----
-
 # My e-paper wiki
 
 A collection of retail tags and e-paper displays I've come across.

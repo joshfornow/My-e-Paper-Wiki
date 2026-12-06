@@ -1,10 +1,3 @@
----
-layout: default
-title: "SE2581JS0G1 - 5.81 inch BWR E-Paper Display"
-description: "Technical specifications, glass reference and hardware information for the SE2581JS0G1 5.81 inch Pervasive BWR e-paper display (256×720)."
-permalink: /screens/581/BWR/SE2581JS0G1/
----
-
 # SE2581JS0G1
 
 ![Panel](pictures/VU-5.9-GU110-BWR-gray-screen-01.webp)

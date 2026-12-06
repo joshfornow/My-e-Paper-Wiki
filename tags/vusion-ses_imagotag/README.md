@@ -1,8 +1,3 @@
----
-layout: default
-description: "SES-imagotag and Vusion electronic shelf labels and their Pervasive e-paper panels."
----
-
 # SES-imagotag / Vusion
 
 | Tag | Product | Panel |
