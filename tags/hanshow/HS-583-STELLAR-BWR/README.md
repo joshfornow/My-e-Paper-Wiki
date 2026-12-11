@@ -17,7 +17,7 @@ Hanshow **Stellar** 5.83", white housing.
 | Name    | Stellar                                                                         |
 | Model   | Stellar-XXL3N@                                                                  |
 | Housing | white                                                                           |
-| Panel   | [HINK-E0583A01](../../../screens/583/BWR/HINK-E0583A01/), BWR, 648×480 |
+| Panel   | [HINK-E0583A01](/My-e-Paper-Wiki/screens/583/BWR/HINK-E0583A01/README.html), BWR, 648×480 |
 
 Details in [doc/references.md](doc/references.html).
 

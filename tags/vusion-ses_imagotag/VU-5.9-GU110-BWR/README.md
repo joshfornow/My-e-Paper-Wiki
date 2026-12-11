@@ -17,7 +17,7 @@ SES-imagotag / **Vusion** 5.9" class tag, gray housing.
 | Name    | VUSION 5.9 BWR GU110                                                        |
 | Model   | EDG3-0590-A                                                                 |
 | Housing | gray                                                                        |
-| Panel   | [SE2581JS0G1](../../../screens/581/BWR/SE2581JS0G1/), BWR, 256×720 |
+| Panel   | [SE2581JS0G1](/My-e-Paper-Wiki/screens/581/BWR/SE2581JS0G1/README.html), BWR, 256×720 |
 
 Details in [doc/references.md](doc/references.html).
 

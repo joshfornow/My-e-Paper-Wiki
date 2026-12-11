@@ -17,7 +17,7 @@ Hanshow **Polaris Pro-280Q-N**, white housing. Four-color (BWRY) 2.8" class tag.
 | Name    | Polaris Pro                                                                  |
 | Model   | Polaris Pro-280Q-N                                                           |
 | Housing | white                                                                        |
-| Panel   | [KEGM028002E02-J661](../../../screens/290/BWRY/KEGM028002E02-J661/) |
+| Panel   | [KEGM028002E02-J661](/My-e-Paper-Wiki/screens/290/BWRY/KEGM028002E02-J661/README.html) |
 
 Details in [doc/references.md](doc/references.html).
 

@@ -5,7 +5,7 @@ description: "Hanshow Nebular 290 e-paper ESL tag, model Nebular-290R-N, panel F
 
 # HS-290-NEBULAR-BWR
 
-Hanshow **Nebular-290R-N**, black housing. Panel matches the [FPC5715](../../../screens/290/BWR/FPC5715/) flex used on Nebular 2.9" tags.
+Hanshow **Nebular-290R-N**, black housing. Panel matches the [FPC5715](/My-e-Paper-Wiki/screens/290/BWR/FPC5715/README.html) flex used on Nebular 2.9" tags.
 
 ![Front](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)
 
@@ -17,7 +17,7 @@ Hanshow **Nebular-290R-N**, black housing. Panel matches the [FPC5715](../../../
 | Name    | Nebular                                                             |
 | Model   | Nebular-290R-N                                                      |
 | Housing | black                                                               |
-| Panel   | [FPC5715](../../../screens/290/BWR/FPC5715/), BWR, 384×168 |
+| Panel   | [FPC5715](/My-e-Paper-Wiki/screens/290/BWR/FPC5715/README.html), BWR, 384×168 |
 
 Details in [doc/references.md](doc/references.html).
 

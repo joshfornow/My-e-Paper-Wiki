@@ -28,7 +28,7 @@ Pervasive vendor GxEPD2 fork required.
 
 | Tag | Panel source |
 | --- | --- |
-| [![VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.webp)](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR) | [VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR) |
+| [![VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.webp)](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.html) | [VU-2.6-GU110-BWR](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.html) |
 
 Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/code/panel.ino).
 

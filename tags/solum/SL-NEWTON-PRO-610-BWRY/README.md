@@ -17,7 +17,7 @@ Solum **Newton Pro 6.1" BWRY Normal**, black housing.
 | Name         | Newton Pro 6.1" BWRY Normal                                             |
 | Model        | EL060H6W4A                                                              |
 | Housing      | black                                                                   |
-| Panel        | [FPC-8629](../../../screens/610/BWRY/FPC-8629/), BWRY, 648×480 |
+| Panel        | [FPC-8629](/My-e-Paper-Wiki/screens/610/BWRY/FPC-8629/README.html), BWRY, 648×480 |
 
 Details in [doc/references.md](doc/references.html).
 

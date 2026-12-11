@@ -27,7 +27,7 @@ TBD when a GxEPD2 probe is confirmed.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-213-NEBULAR-BWR](../../../../tags/hanshow/HS-213-NEBULAR-BWR/pictures/HS-213-NEBULAR-BWR-white-front-01.webp)](../../../../tags/hanshow/HS-213-NEBULAR-BWR/) | [HS-213-NEBULAR-BWR](../../../../tags/hanshow/HS-213-NEBULAR-BWR/) |
+| [![HS-213-NEBULAR-BWR](../../../../tags/hanshow/HS-213-NEBULAR-BWR/pictures/HS-213-NEBULAR-BWR-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-213-NEBULAR-BWR/README.html) | [HS-213-NEBULAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-213-NEBULAR-BWR/README.html) |
 
 ## Panel photos
 

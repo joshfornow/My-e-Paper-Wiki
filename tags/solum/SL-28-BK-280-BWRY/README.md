@@ -17,7 +17,7 @@ Solum **2.8 BK**, black housing.
 | Name    | 2.8 BK                                                                            |
 | Model   | EL028R8B4C                                                                        |
 | Housing | black                                                                             |
-| Panel   | [HINK-E0276A01](../../../screens/280/BWRY/HINK-E0276A01/), BWRY, 296×128 |
+| Panel   | [HINK-E0276A01](/My-e-Paper-Wiki/screens/280/BWRY/HINK-E0276A01/README.html), BWRY, 296×128 |
 
 Details in [doc/references.md](doc/references.html).
 

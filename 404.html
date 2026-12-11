@@ -6,7 +6,7 @@ permalink: /404.html
 
 <h1>Page not found</h1>
 
-<p>Redirecting to the closest section…</p>
+<p>Redirecting to the page…</p>
 
 <p>If nothing happens, go to the <a id="fallback" href="{{ '/' | relative_url }}">home page</a>.</p>
 
@@ -15,31 +15,37 @@ permalink: /404.html
   var base = {{ '/' | relative_url | jsonify }};
   if (!base || base.slice(-1) !== '/') base += '/';
 
-  var path = location.pathname || '';
+  var path = location.pathname || base;
   var fallback = document.getElementById('fallback');
 
   function go(url) {
+    if (!url || url === path) url = base;
     if (fallback) fallback.setAttribute('href', url);
-    location.replace(url);
+    if (url !== path) location.replace(url);
   }
 
-  // Old Jekyll / crawler URLs: .../README.html → parent directory
+  if (path === base || /\/404\.html$/i.test(path)) {
+    go(base);
+    return;
+  }
+
+  // GitHub Pages publishes folder README.md as README.html, not as the directory index.
   if (/\/README\.html$/i.test(path)) {
-    go(path.replace(/\/README\.html$/i, '/'));
+    var parent = path.replace(/\/[^/]+\/README\.html$/i, '/README.html');
+    if (parent.indexOf(base) !== 0) go(base);
+    else go(parent);
     return;
   }
 
-  // Any other miss: climb one directory under the site baseurl
-  var trimmed = path.replace(/\/+$/, '');
-  var parts = trimmed.split('/').filter(Boolean);
-  var baseParts = base.replace(/\/+$/, '').split('/').filter(Boolean);
-
-  if (parts.length > baseParts.length) {
-    parts.pop();
-    go('/' + parts.join('/') + '/');
+  if (/\.html$/i.test(path)) {
+    var dir = path.replace(/\/[^/]+$/, '/');
+    if (dir.indexOf(base) !== 0) go(base);
+    else go(dir + 'README.html');
     return;
   }
 
-  go(base);
+  var folder = /\/$/.test(path) ? path : path + '/';
+  if (folder.indexOf(base) !== 0) go(base);
+  else go(folder + 'README.html');
 })();
 </script>

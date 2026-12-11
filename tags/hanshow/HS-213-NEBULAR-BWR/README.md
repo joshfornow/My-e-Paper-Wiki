@@ -17,7 +17,7 @@ Hanshow Nebular 213 (**Nebular** 2.13" class, model **Nebular-213R-N**). Documen
 | Name    | Nebular                                                                  |
 | Model   | Nebular-213R-N                                                           |
 | Housing | black and white                                                          |
-| Panel   | [HINK-E0213A265](../../../screens/213/BWR/HINK-E0213A265/), BWR |
+| Panel   | [HINK-E0213A265](/My-e-Paper-Wiki/screens/213/BWR/HINK-E0213A265/README.html), BWR |
 
 Details in [doc/references.md](doc/references.html).
 

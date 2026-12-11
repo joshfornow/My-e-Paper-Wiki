@@ -17,7 +17,7 @@ Hanshow **Nebular-420R-N**, black housing.
 | Name    | Nebular                                                           |
 | Model   | Nebular-420R-N                                                    |
 | Housing | black                                                             |
-| Panel   | [143302](../../../screens/420/BWR/143302/), BWR, 400×300 |
+| Panel   | [143302](/My-e-Paper-Wiki/screens/420/BWR/143302/README.html), BWR, 400×300 |
 
 Details in [doc/references.md](doc/references.html).
 

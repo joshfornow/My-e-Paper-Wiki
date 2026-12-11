@@ -17,7 +17,7 @@ Solum **7.5 BK**, black housing. Large four-color retail tag.
 | Name    | 7.5 BK                                                                  |
 | Model   | ELM75R8B4C                                                              |
 | Housing | black                                                                   |
-| Panel   | [FPC-7909](../../../screens/750/BWRY/FPC-7909/), BWRY, 800×480 |
+| Panel   | [FPC-7909](/My-e-Paper-Wiki/screens/750/BWRY/FPC-7909/README.html), BWRY, 800×480 |
 
 Details in [doc/references.md](doc/references.html).
 
