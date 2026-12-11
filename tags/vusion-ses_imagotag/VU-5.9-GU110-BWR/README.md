@@ -1,4 +1,7 @@
 ---
+permalink: /tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/
+redirect_from:
+  - /tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/README.html
 title: "SES-imagotag / Vusion VUSION 5.9 BWR GU110 — SE2581JS0G1"
 description: "SES-imagotag / Vusion VUSION 5.9 BWR GU110 e-paper ESL tag, model EDG3-0590-A, panel SE2581JS0G1. Photos, markings, and flex references."
 ---
@@ -17,7 +20,7 @@ SES-imagotag / **Vusion** 5.9" class tag, gray housing.
 | Name    | VUSION 5.9 BWR GU110                                                        |
 | Model   | EDG3-0590-A                                                                 |
 | Housing | gray                                                                        |
-| Panel   | [SE2581JS0G1](/My-e-Paper-Wiki/screens/581/BWR/SE2581JS0G1/README.html), BWR, 256×720 |
+| Panel   | [SE2581JS0G1](/My-e-Paper-Wiki/screens/581/BWR/SE2581JS0G1/), BWR, 256×720 |
 
 Details in [doc/references.md](doc/references.html).
 

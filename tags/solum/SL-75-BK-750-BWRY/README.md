@@ -1,4 +1,7 @@
 ---
+permalink: /tags/solum/SL-75-BK-750-BWRY/
+redirect_from:
+  - /tags/solum/SL-75-BK-750-BWRY/README.html
 title: "Solum 7.5 BK 7.5-inch — FPC-7909"
 description: "Solum 7.5 BK 7.5-inch e-paper ESL tag, model ELM75R8B4C, panel FPC-7909, 7.5-inch class. Photos, markings, and flex references."
 ---
@@ -17,7 +20,7 @@ Solum **7.5 BK**, black housing. Large four-color retail tag.
 | Name    | 7.5 BK                                                                  |
 | Model   | ELM75R8B4C                                                              |
 | Housing | black                                                                   |
-| Panel   | [FPC-7909](/My-e-Paper-Wiki/screens/750/BWRY/FPC-7909/README.html), BWRY, 800×480 |
+| Panel   | [FPC-7909](/My-e-Paper-Wiki/screens/750/BWRY/FPC-7909/), BWRY, 800×480 |
 
 Details in [doc/references.md](doc/references.html).
 

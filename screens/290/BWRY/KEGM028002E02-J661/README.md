@@ -1,4 +1,7 @@
 ---
+permalink: /screens/290/BWRY/KEGM028002E02-J661/
+redirect_from:
+  - /screens/290/BWRY/KEGM028002E02-J661/README.html
 title: "KEGM028002E02-J661 — 2.9-inch BWRY e-paper panel"
 description: "KEGM028002E02-J661 2.9-inch BWRY e-paper panel from HS-290-POLARIS-PRO-BWRY. Flex markings, photos, and driver notes."
 ---
@@ -27,7 +30,7 @@ TBD.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.html) | [HS-290-POLARIS-PRO-BWRY](/My-e-Paper-Wiki/tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.html) |
+| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-290-POLARIS-PRO-BWRY/) | [HS-290-POLARIS-PRO-BWRY](/My-e-Paper-Wiki/tags/hanshow/HS-290-POLARIS-PRO-BWRY/) |
 
 <!-- photo-refs:start -->
 

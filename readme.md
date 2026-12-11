@@ -47,10 +47,10 @@ the-epaper-wiki/
 
 |                                                                                                                 | Brand                                    | Index                                                                    |
 | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
-| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/](/My-e-Paper-Wiki/tags/solum/README.html)                             |
-| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/](/My-e-Paper-Wiki/tags/hanshow/README.html)                         |
-| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/README.html) |
-| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/](/My-e-Paper-Wiki/screens/README.html)                                   |
+| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/](/My-e-Paper-Wiki/tags/solum/)                             |
+| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/](/My-e-Paper-Wiki/tags/hanshow/)                         |
+| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/) |
+| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/](/My-e-Paper-Wiki/screens/)                                   |
 
 Panel size folders use a three-digit code (e.g. `280` ≈ 2.8", `583` ≈ 5.83", `581` ≈ 5.81"). Palette codes are `BWR`, `BWRY`, etc.
 

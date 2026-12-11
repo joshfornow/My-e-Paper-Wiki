@@ -1,4 +1,7 @@
 ---
+permalink: /screens/213/BWR/HINK-E0213A265/
+redirect_from:
+  - /screens/213/BWR/HINK-E0213A265/README.html
 title: "HINK-E0213A265 — 2.13-inch BWR e-paper panel"
 description: "HINK-E0213A265 2.13-inch BWR e-paper panel from HS-213-NEBULAR-BWR. Flex markings, photos, and driver notes."
 ---
@@ -27,7 +30,7 @@ TBD when a GxEPD2 probe is confirmed.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-213-NEBULAR-BWR](../../../../tags/hanshow/HS-213-NEBULAR-BWR/pictures/HS-213-NEBULAR-BWR-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-213-NEBULAR-BWR/README.html) | [HS-213-NEBULAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-213-NEBULAR-BWR/README.html) |
+| [![HS-213-NEBULAR-BWR](../../../../tags/hanshow/HS-213-NEBULAR-BWR/pictures/HS-213-NEBULAR-BWR-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-213-NEBULAR-BWR/) | [HS-213-NEBULAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-213-NEBULAR-BWR/) |
 
 ## Panel photos
 

@@ -1,4 +1,7 @@
 ---
+permalink: /screens/280/BWRY/HINK-E0276A01/
+redirect_from:
+  - /screens/280/BWRY/HINK-E0276A01/README.html
 title: "HINK-E0276A01 — 2.8-inch BWRY e-paper panel"
 description: "HINK-E0276A01 2.8-inch BWRY e-paper panel from SL-28-BK-280-BWRY. Flex markings, photos, and driver notes."
 ---
@@ -30,7 +33,7 @@ Custom class `GxEPD2_276c_E0276A01`. `setRotation(1)` → 296×128.
 
 | Tag | Panel source |
 | --- | --- |
-| [![SL-28-BK-280-BWRY](../../../../tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-front-01.webp)](/My-e-Paper-Wiki/tags/solum/SL-28-BK-280-BWRY/README.html) | [SL-28-BK-280-BWRY](/My-e-Paper-Wiki/tags/solum/SL-28-BK-280-BWRY/README.html) |
+| [![SL-28-BK-280-BWRY](../../../../tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-front-01.webp)](/My-e-Paper-Wiki/tags/solum/SL-28-BK-280-BWRY/) | [SL-28-BK-280-BWRY](/My-e-Paper-Wiki/tags/solum/SL-28-BK-280-BWRY/) |
 
 Example sketch: [panel.ino](../../../../tags/solum/SL-28-BK-280-BWRY/code/panel.ino).
 

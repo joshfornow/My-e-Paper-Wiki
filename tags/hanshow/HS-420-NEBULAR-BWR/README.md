@@ -1,4 +1,7 @@
 ---
+permalink: /tags/hanshow/HS-420-NEBULAR-BWR/
+redirect_from:
+  - /tags/hanshow/HS-420-NEBULAR-BWR/README.html
 title: "Hanshow Nebular 420 — 143302"
 description: "Hanshow Nebular 420 e-paper ESL tag, model Nebular-420R-N, panel 143302, 4.2-inch class. Photos, markings, and flex references."
 ---
@@ -17,7 +20,7 @@ Hanshow **Nebular-420R-N**, black housing.
 | Name    | Nebular                                                           |
 | Model   | Nebular-420R-N                                                    |
 | Housing | black                                                             |
-| Panel   | [143302](/My-e-Paper-Wiki/screens/420/BWR/143302/README.html), BWR, 400×300 |
+| Panel   | [143302](/My-e-Paper-Wiki/screens/420/BWR/143302/), BWR, 400×300 |
 
 Details in [doc/references.md](doc/references.html).
 

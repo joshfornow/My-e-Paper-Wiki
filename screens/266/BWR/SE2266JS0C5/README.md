@@ -1,4 +1,7 @@
 ---
+permalink: /screens/266/BWR/SE2266JS0C5/
+redirect_from:
+  - /screens/266/BWR/SE2266JS0C5/README.html
 title: "SE2266JS0C5 — 2.6-inch BWR e-paper panel"
 description: "SE2266JS0C5 2.6-inch BWR e-paper panel from VU-2.6-GU110-BWR. Flex markings, photos, and driver notes."
 ---
@@ -28,7 +31,7 @@ Pervasive vendor GxEPD2 fork required.
 
 | Tag | Panel source |
 | --- | --- |
-| [![VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.webp)](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.html) | [VU-2.6-GU110-BWR](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.html) |
+| [![VU-2.6-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/pictures/VU-2.6-GU110-BWR-black-front-01.webp)](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/) | [VU-2.6-GU110-BWR](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/) |
 
 Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/code/panel.ino).
 

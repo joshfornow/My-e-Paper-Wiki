@@ -1,4 +1,7 @@
 ---
+permalink: /screens/583/BWR/HINK-E0583A01/
+redirect_from:
+  - /screens/583/BWR/HINK-E0583A01/README.html
 title: "HINK-E0583A01 — 5.83-inch BWR e-paper panel"
 description: "HINK-E0583A01 5.83-inch BWR e-paper panel from HS-583-NEBULAR-BWR, HS-583-STELLAR-BWR. Flex markings, photos, and driver notes."
 ---
@@ -25,8 +28,8 @@ Full **648×480** buffer only—never HEIGHT/2 paging.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-583-STELLAR-BWR](../../../../tags/hanshow/HS-583-STELLAR-BWR/pictures/HS-583-STELLAR-BWR-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-583-STELLAR-BWR/README.html) | [HS-583-STELLAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-583-STELLAR-BWR/README.html) |
-| [![HS-583-NEBULAR-BWR](../../../../tags/hanshow/HS-583-NEBULAR-BWR/pictures/HS-583-NEBULAR-BWR-black-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-583-NEBULAR-BWR/README.html) | [HS-583-NEBULAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-583-NEBULAR-BWR/README.html) |
+| [![HS-583-STELLAR-BWR](../../../../tags/hanshow/HS-583-STELLAR-BWR/pictures/HS-583-STELLAR-BWR-white-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-583-STELLAR-BWR/) | [HS-583-STELLAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-583-STELLAR-BWR/) |
+| [![HS-583-NEBULAR-BWR](../../../../tags/hanshow/HS-583-NEBULAR-BWR/pictures/HS-583-NEBULAR-BWR-black-front-01.webp)](/My-e-Paper-Wiki/tags/hanshow/HS-583-NEBULAR-BWR/) | [HS-583-NEBULAR-BWR](/My-e-Paper-Wiki/tags/hanshow/HS-583-NEBULAR-BWR/) |
 
 Example sketch: [panel.ino](../../../../tags/hanshow/HS-583-STELLAR-BWR/code/panel.ino).
 

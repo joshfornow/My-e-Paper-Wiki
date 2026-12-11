@@ -1,4 +1,7 @@
 ---
+permalink: /screens/610/BWRY/FPC-8629/
+redirect_from:
+  - /screens/610/BWRY/FPC-8629/README.html
 title: "FPC-8629 — 6.1-inch BWRY e-paper panel"
 description: "FPC-8629 6.1-inch BWRY e-paper panel from SL-NEWTON-PRO-610-BWRY. Flex markings, photos, and driver notes."
 ---
@@ -30,7 +33,7 @@ Four-color **6.1"** panel, 648×480. Flex **FPC-8629**
 
 | Tag                                                                                                                         | Panel source                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](/My-e-Paper-Wiki/tags/solum/SL-NEWTON-PRO-610-BWRY/README.html) |
+| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](/My-e-Paper-Wiki/tags/solum/SL-NEWTON-PRO-610-BWRY/) |
 
 Example sketch: [panel.ino](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
 

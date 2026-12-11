@@ -1,4 +1,7 @@
 ---
+permalink: /screens/581/BWR/SE2581JS0G1/
+redirect_from:
+  - /screens/581/BWR/SE2581JS0G1/README.html
 title: "SE2581JS0G1 — 5.81-inch BWR e-paper panel"
 description: "SE2581JS0G1 5.81-inch BWR e-paper panel from VU-5.9-GU110-BWR. Flex markings, photos, and driver notes."
 ---
@@ -29,7 +32,7 @@ Pervasive vendor library.
 
 | Tag                                                                                                                    | Panel source                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| ![VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | [VU-5.9-GU110-BWR](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/README.html) |
+| ![VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | [VU-5.9-GU110-BWR](/My-e-Paper-Wiki/tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/) |
 
 Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/code/panel.ino).
 

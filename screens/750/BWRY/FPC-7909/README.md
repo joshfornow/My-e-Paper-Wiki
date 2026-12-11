@@ -1,4 +1,7 @@
 ---
+permalink: /screens/750/BWRY/FPC-7909/
+redirect_from:
+  - /screens/750/BWRY/FPC-7909/README.html
 title: "FPC-7909 — 7.5-inch BWRY e-paper panel"
 description: "FPC-7909 7.5-inch BWRY e-paper panel from SL-75-BK-750-BWRY. Flex markings, photos, and driver notes."
 ---
@@ -29,7 +32,7 @@ Four-color **7.5"** panel, 800×480. Flex **FPC-7909**.
 
 | Tag                                                                                                          | Panel source                                                            |
 | ------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------- |
-| ![SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/pictures/SL-75-BK-750-BWRY-black-front-01.webp) | [SL-75-BK-750-BWRY](/My-e-Paper-Wiki/tags/solum/SL-75-BK-750-BWRY/README.html) |
+| ![SL-75-BK-750-BWRY](../../../../tags/solum/SL-75-BK-750-BWRY/pictures/SL-75-BK-750-BWRY-black-front-01.webp) | [SL-75-BK-750-BWRY](/My-e-Paper-Wiki/tags/solum/SL-75-BK-750-BWRY/) |
 
 Example sketch: [panel.ino](../../../../tags/solum/SL-75-BK-750-BWRY/code/panel.ino).
 

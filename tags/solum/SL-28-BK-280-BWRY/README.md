@@ -1,4 +1,7 @@
 ---
+permalink: /tags/solum/SL-28-BK-280-BWRY/
+redirect_from:
+  - /tags/solum/SL-28-BK-280-BWRY/README.html
 title: "Solum 2.8 BK 2.8-inch — HINK-E0276A01"
 description: "Solum 2.8 BK 2.8-inch e-paper ESL tag, model EL028R8B4C, panel HINK-E0276A01, 2.8-inch class. Photos, markings, and flex references."
 ---
@@ -17,7 +20,7 @@ Solum **2.8 BK**, black housing.
 | Name    | 2.8 BK                                                                            |
 | Model   | EL028R8B4C                                                                        |
 | Housing | black                                                                             |
-| Panel   | [HINK-E0276A01](/My-e-Paper-Wiki/screens/280/BWRY/HINK-E0276A01/README.html), BWRY, 296×128 |
+| Panel   | [HINK-E0276A01](/My-e-Paper-Wiki/screens/280/BWRY/HINK-E0276A01/), BWRY, 296×128 |
 
 Details in [doc/references.md](doc/references.html).
 

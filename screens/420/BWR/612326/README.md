@@ -1,4 +1,7 @@
 ---
+permalink: /screens/420/BWR/612326/
+redirect_from:
+  - /screens/420/BWR/612326/README.html
 title: "612326 — 4.2-inch BWR e-paper panel"
 description: "612326 4.2-inch BWR e-paper panel from retail ESL tags. Flex markings, photos, and driver notes."
 ---

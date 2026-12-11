@@ -29,23 +29,18 @@ permalink: /404.html
     return;
   }
 
-  // GitHub Pages publishes folder README.md as README.html, not as the directory index.
+  // Old README.html URLs belong on the folder page.
   if (/\/README\.html$/i.test(path)) {
-    var parent = path.replace(/\/[^/]+\/README\.html$/i, '/README.html');
-    if (parent.indexOf(base) !== 0) go(base);
-    else go(parent);
+    go(path.replace(/README\.html$/i, ''));
     return;
   }
 
   if (/\.html$/i.test(path)) {
-    var dir = path.replace(/\/[^/]+$/, '/');
-    if (dir.indexOf(base) !== 0) go(base);
-    else go(dir + 'README.html');
+    go(path.replace(/\/[^/]+$/, '/'));
     return;
   }
 
   var folder = /\/$/.test(path) ? path : path + '/';
-  if (folder.indexOf(base) !== 0) go(base);
-  else go(folder + 'README.html');
+  go(folder.replace(/\/[^/]+\/$/, '/'));
 })();
 </script>

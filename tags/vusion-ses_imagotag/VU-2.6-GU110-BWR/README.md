@@ -1,4 +1,7 @@
 ---
+permalink: /tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/
+redirect_from:
+  - /tags/vusion-ses_imagotag/VU-2.6-GU110-BWR/README.html
 title: "SES-imagotag / Vusion 2.6 GU110 — SE2266JS0C5"
 description: "SES-imagotag / Vusion 2.6 GU110 e-paper ESL tag, panel SE2266JS0C5. Photos, markings, and flex references."
 ---
@@ -16,7 +19,7 @@ SES-imagotag / **Vusion** 2.6" class tag (Pervasive panel).
 | Brand   | SES-imagotag / Vusion                                                       |
 | Name    | 2.6 GU110                                                                   |
 | Housing | gray                                                                        |
-| Panel   | [SE2266JS0C5](/My-e-Paper-Wiki/screens/266/BWR/SE2266JS0C5/README.html), BWR, 296×152 |
+| Panel   | [SE2266JS0C5](/My-e-Paper-Wiki/screens/266/BWR/SE2266JS0C5/), BWR, 296×152 |
 
 Details in [doc/references.md](doc/references.html).
 
