@@ -1,4 +1,11 @@
+---
+title: "KEGM028002E02-J661 — 2.9-inch BWRY e-paper panel"
+description: "KEGM028002E02-J661 2.9-inch BWRY e-paper panel from HS-290-POLARIS-PRO-BWRY. Flex markings, photos, and driver notes."
+---
+
 # KEGM028002E02-J661
+
+KEGM028002E02-J661 is a 2.9-inch BWRY e-paper panel. From Hanshow Polaris Pro ESL tags.
 
 ![Panel](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)
 
@@ -20,7 +27,7 @@ TBD.
 
 | Tag | Panel source |
 | --- | --- |
-| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) | [HS-290-POLARIS-PRO-BWRY](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-290-POLARIS-PRO-BWRY/README.md) |
+| [![HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/pictures/HS-290-POLARIS-PRO-BWRY-white-front-01.webp)](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/) | [HS-290-POLARIS-PRO-BWRY](../../../../tags/hanshow/HS-290-POLARIS-PRO-BWRY/) |
 
 <!-- photo-refs:start -->
 
@@ -28,14 +35,13 @@ TBD.
 
 | Photo | Extracted references |
 | --- | --- |
-| [![HS-290-POLARIS-PRO-BWRY-white-screen-01.webp](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/290/BWRY/KEGM028002E02-J661/pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp) | `KEGM028002E02-J661` (Panel module / glass ID); `P280031-Q080-5A57-H` (Panel module / glass ID) |
+| [![HS-290-POLARIS-PRO-BWRY-white-screen-01.webp](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp) | `KEGM028002E02-J661` (Panel module / glass ID); `P280031-Q080-5A57-H` (Panel module / glass ID) |
 
 <!-- photo-refs:end -->
 
-
 ## Panel photos
-
 
 ![HS-290-POLARIS-PRO-BWRY-white-screen-01](pictures/HS-290-POLARIS-PRO-BWRY-white-screen-01.webp)
 
 ![HS-290-POLARIS-PRO-BWRY-white-pinout-02](pictures/HS-290-POLARIS-PRO-BWRY-white-pinout-02.webp)
+

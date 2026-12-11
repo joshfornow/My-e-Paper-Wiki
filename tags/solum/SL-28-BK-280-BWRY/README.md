@@ -1,3 +1,8 @@
+---
+title: "Solum 2.8 BK 2.8-inch — HINK-E0276A01"
+description: "Solum 2.8 BK 2.8-inch e-paper ESL tag, model EL028R8B4C, panel HINK-E0276A01, 2.8-inch class. Photos, markings, and flex references."
+---
+
 # SL-28-BK-280-BWRY
 
 Solum **2.8 BK**, black housing.
@@ -12,9 +17,9 @@ Solum **2.8 BK**, black housing.
 | Name    | 2.8 BK                                                                            |
 | Model   | EL028R8B4C                                                                        |
 | Housing | black                                                                             |
-| Panel   | [HINK-E0276A01](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/280/BWRY/HINK-E0276A01/README.md), BWRY, 296×128 |
+| Panel   | [HINK-E0276A01](../../../screens/280/BWRY/HINK-E0276A01/), BWRY, 296×128 |
 
-Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/doc/references.md).
+Details in [doc/references.md](doc/references.html).
 
 ## Panel
 
@@ -42,7 +47,7 @@ void setup() {
 }
 ```
 
-See [code/panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/code/panel.ino).
+See [code/panel.ino](code/panel.ino).
 
 <!-- photo-refs:start -->
 
@@ -50,9 +55,9 @@ See [code/panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tag
 
 | Photo                                                                                                                                      | Extracted references                                                                                                                                                                                                                                                    |
 | ------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [![SL-28-BK-280-BWRY-black-back-01.webp](pictures/SL-28-BK-280-BWRY-black-back-01.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-back-01.webp)       | `2.8 BK` (ESL tag model / SKU); `EL028R8B4C` (ESL tag model / SKU); `R 217-252486` (FCC / IC / CE / UKCA text); `SOLUM` (Brand or vendor name)                                                                                                                          |
-| [![SL-28-BK-280-BWRY-black-open-02.webp](pictures/SL-28-BK-280-BWRY-black-open-02.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-open-02.webp)       | `101908FF` (PCB silkscreen / revision); `DEN 2604` (Date code / lot); `HINK-E0276A01-A0` (Flex / FPC part number); `ML41M050173A` (PCB silkscreen / revision); `NEWTON_CORE+_2.9_R25-04` (PCB silkscreen / revision); `REALTEK RTL8752HJL` (MCU / radio module marking) |
-| [![SL-28-BK-280-BWRY-black-screen-02.webp](pictures/SL-28-BK-280-BWRY-black-screen-02.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-screen-02.webp) | `63E080Q22K` (Brand or vendor name); `VE0276A01` (Barcode / serial / MAC)                                                                                                                                                                                               |
+| [![SL-28-BK-280-BWRY-black-back-01.webp](pictures/SL-28-BK-280-BWRY-black-back-01.webp)](pictures/SL-28-BK-280-BWRY-black-back-01.webp)       | `2.8 BK` (ESL tag model / SKU); `EL028R8B4C` (ESL tag model / SKU); `R 217-252486` (FCC / IC / CE / UKCA text); `SOLUM` (Brand or vendor name)                                                                                                                          |
+| [![SL-28-BK-280-BWRY-black-open-02.webp](pictures/SL-28-BK-280-BWRY-black-open-02.webp)](pictures/SL-28-BK-280-BWRY-black-open-02.webp)       | `101908FF` (PCB silkscreen / revision); `DEN 2604` (Date code / lot); `HINK-E0276A01-A0` (Flex / FPC part number); `ML41M050173A` (PCB silkscreen / revision); `NEWTON_CORE+_2.9_R25-04` (PCB silkscreen / revision); `REALTEK RTL8752HJL` (MCU / radio module marking) |
+| [![SL-28-BK-280-BWRY-black-screen-02.webp](pictures/SL-28-BK-280-BWRY-black-screen-02.webp)](pictures/SL-28-BK-280-BWRY-black-screen-02.webp) | `63E080Q22K` (Brand or vendor name); `VE0276A01` (Barcode / serial / MAC)                                                                                                                                                                                               |
 
 <!-- photo-refs:end -->
 

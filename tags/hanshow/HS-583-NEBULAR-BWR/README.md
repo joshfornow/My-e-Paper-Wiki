@@ -1,3 +1,8 @@
+---
+title: "Hanshow Nebular 583 — HINK-E0583A01"
+description: "Hanshow Nebular 583 e-paper ESL tag, panel HINK-E0583A01, 5.83-inch class. Photos, markings, and flex references."
+---
+
 # HS-583-NEBULAR-BWR
 
 Hanshow **Nebular** 5.83" class tag, black housing.
@@ -11,17 +16,17 @@ Hanshow **Nebular** 5.83" class tag, black housing.
 | Brand   | Hanshow                                                                         |
 | Name    | Nebular                                                                         |
 | Housing | black                                                                           |
-| Panel   | [HINK-E0583A01](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/583/BWR/HINK-E0583A01/README.md), BWR, 648×480 |
+| Panel   | [HINK-E0583A01](../../../screens/583/BWR/HINK-E0583A01/), BWR, 648×480 |
 
-Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-583-NEBULAR-BWR/doc/references.md).
+Details in [doc/references.md](doc/references.html).
 
 ## Panel
 
-Same resolution family as the [Stellar 583](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-583-NEBULAR-BWR/HS-583-STELLAR-BWR/README.md) panel page (**HINK-E0583A01**).
+Same resolution family as the [Stellar 583](HS-583-STELLAR-BWR/) panel page (**HINK-E0583A01**).
 
 ## Reuse
 
-For panel extraction, start from the [HINK-E0583A01](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/583/BWR/HINK-E0583A01/README.md) driver notes and [Stellar example](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-583-STELLAR-BWR/code/panel.ino).
+For panel extraction, start from the [HINK-E0583A01](../../../screens/583/BWR/HINK-E0583A01/) driver notes and [Stellar example](../HS-583-STELLAR-BWR/code/panel.ino).
 
 ## References from photos
 

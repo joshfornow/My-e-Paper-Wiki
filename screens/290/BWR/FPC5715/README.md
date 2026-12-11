@@ -1,8 +1,15 @@
+---
+title: "FPC5715 — 2.9-inch BWR e-paper panel"
+description: "FPC5715 2.9-inch BWR e-paper panel from HS-290-NEBULAR-BWR. Flex markings, photos, and driver notes."
+---
+
 # FPC5715
+
+FPC5715 is a 2.9-inch BWR e-paper panel. From Hanshow Nebular 290 ESL tags.
 
 ![Panel](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)
 
-Three-color **2.9"** class panel (BWR). Flex **FPC5715**. Bench pattern on [HS-290-NEBULAR-BWR](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-290-NEBULAR-BWR/README.md) reads **384×168**.
+Three-color **2.9"** class panel (BWR). Flex **FPC5715**. Bench pattern on [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/) reads **384×168**.
 
 ## Notes
 
@@ -19,8 +26,9 @@ No code example yet.
 
 | Tag                                                                                                                                                                        | Panel source                                                                |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| [![HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-290-NEBULAR-BWR/README.md) | [HS-290-NEBULAR-BWR](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-290-NEBULAR-BWR/README.md) |
+| [![HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/pictures/HS-290-NEBULAR-BWR-black-front-01.webp)](../../../../tags/hanshow/HS-290-NEBULAR-BWR/) | [HS-290-NEBULAR-BWR](../../../../tags/hanshow/HS-290-NEBULAR-BWR/) |
 
 ## Panel photos
 
 ![HS-290-NEBULAR-BWR-black-front-01](pictures/HS-290-NEBULAR-BWR-black-front-01.webp)
+

@@ -1,3 +1,8 @@
+---
+title: "Solum Newton Pro 6.1-inch — FPC-8629"
+description: "Solum Newton Pro 6.1-inch e-paper ESL tag, model EL060H6W4A, panel FPC-8629, 6.1-inch class. Photos, markings, and flex references."
+---
+
 # SL-NEWTON-PRO-610-BWRY
 
 Solum **Newton Pro 6.1" BWRY Normal**, black housing.
@@ -12,9 +17,9 @@ Solum **Newton Pro 6.1" BWRY Normal**, black housing.
 | Name         | Newton Pro 6.1" BWRY Normal                                             |
 | Model        | EL060H6W4A                                                              |
 | Housing      | black                                                                   |
-| Panel        | [FPC-8629](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/610/BWRY/FPC-8629/README.md), BWRY, 648×480 |
+| Panel        | [FPC-8629](../../../screens/610/BWRY/FPC-8629/), BWRY, 648×480 |
 
-Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-NEWTON-PRO-610-BWRY/doc/references.md).
+Details in [doc/references.md](doc/references.html).
 
 ## Panel
 
@@ -42,7 +47,7 @@ void setup() {
 }
 ```
 
-See [code/panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
+See [code/panel.ino](code/panel.ino).
 
 ## References from photos
 

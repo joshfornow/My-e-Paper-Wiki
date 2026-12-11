@@ -1,6 +1,11 @@
+---
+title: "Hanshow Nebular 213 — HINK-E0213A265"
+description: "Hanshow Nebular 213 e-paper ESL tag, model Nebular-213R-N, panel HINK-E0213A265, 2.13-inch class. Photos, markings, and flex references."
+---
+
 # HS-213-NEBULAR-BWR
 
-Hanshow **Nebular** 2.13" class tag (folder size code `213`). Documented with **black** and **white** housings.
+Hanshow Nebular 213 (**Nebular** 2.13" class, model **Nebular-213R-N**). Documented with **black** and **white** housings.
 
 ![Front](pictures/HS-213-NEBULAR-BWR-white-front-01.webp)
 
@@ -12,9 +17,9 @@ Hanshow **Nebular** 2.13" class tag (folder size code `213`). Documented with **
 | Name    | Nebular                                                                  |
 | Model   | Nebular-213R-N                                                           |
 | Housing | black and white                                                          |
-| Panel   | [HINK-E0213A265](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/213/BWR/HINK-E0213A265/README.md), BWR |
+| Panel   | [HINK-E0213A265](../../../screens/213/BWR/HINK-E0213A265/), BWR |
 
-Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-213-NEBULAR-BWR/doc/references.md).
+Details in [doc/references.md](doc/references.html).
 
 ## References from photos
 

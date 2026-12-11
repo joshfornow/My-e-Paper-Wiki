@@ -47,10 +47,10 @@ the-epaper-wiki/
 
 |                                                                                                                 | Brand                                    | Index                                                                    |
 | --------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------------------------------------------------------ |
-| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/README.md)                             |
-| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/README.md)                         |
-| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/vusion-ses_imagotag/README.md) |
-| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/README.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/README.md)                                   |
+| ![Solum](pictures/SL-28-BK-280-BWRY-black-front-01.webp)                            | Solum (Newton)                           | [tags/solum/](tags/solum/)                             |
+| ![Hanshow](pictures/HS-583-STELLAR-BWR-white-front-01.webp)                      | Hanshow (Nebular, Stellar, Polaris)      | [tags/hanshow/](tags/hanshow/)                         |
+| ![SES-imagotag / Vusion](pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | SES-imagotag / Vusion (Pervasive panels) | [tags/vusion-ses_imagotag/](tags/vusion-ses_imagotag/) |
+| ![Panel](pictures/HS-583-NEBULAR-BWR-black-screen-01.webp)                         | All panels (by size)                     | [screens/](screens/)                                   |
 
 Panel size folders use a three-digit code (e.g. `280` ≈ 2.8", `583` ≈ 5.83", `581` ≈ 5.81"). Palette codes are `BWR`, `BWRY`, etc.
 

@@ -1,4 +1,11 @@
+---
+title: "HINK-E0276A01 — 2.8-inch BWRY e-paper panel"
+description: "HINK-E0276A01 2.8-inch BWRY e-paper panel from SL-28-BK-280-BWRY. Flex markings, photos, and driver notes."
+---
+
 # HINK-E0276A01
+
+HINK-E0276A01 is a 2.8-inch BWRY e-paper panel. From Solum SL-28-BK-280-BWRY ESL tags.
 
 ![Panel](pictures/SL-28-BK-280-BWRY-black-screen-01.webp)
 
@@ -23,9 +30,9 @@ Custom class `GxEPD2_276c_E0276A01`. `setRotation(1)` → 296×128.
 
 | Tag | Panel source |
 | --- | --- |
-| [![SL-28-BK-280-BWRY](../../../../tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-front-01.webp)](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/README.md) | [SL-28-BK-280-BWRY](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/README.md) |
+| [![SL-28-BK-280-BWRY](../../../../tags/solum/SL-28-BK-280-BWRY/pictures/SL-28-BK-280-BWRY-black-front-01.webp)](../../../../tags/solum/SL-28-BK-280-BWRY/) | [SL-28-BK-280-BWRY](../../../../tags/solum/SL-28-BK-280-BWRY/) |
 
-Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-28-BK-280-BWRY/code/panel.ino).
+Example sketch: [panel.ino](../../../../tags/solum/SL-28-BK-280-BWRY/code/panel.ino).
 
 ## References from photos
 
@@ -35,7 +42,7 @@ Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/m
 
 ## Panel photos
 
-
 ![SL-28-BK-280-BWRY-black-screen-01](pictures/SL-28-BK-280-BWRY-black-screen-01.webp)
 
 ![SL-28-BK-280-BWRY-black-screen-02](pictures/SL-28-BK-280-BWRY-black-screen-02.webp)
+

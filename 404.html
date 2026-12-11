@@ -1,0 +1,45 @@
+---
+layout: default
+title: Page not found
+permalink: /404.html
+---
+
+<h1>Page not found</h1>
+
+<p>Redirecting to the closest section…</p>
+
+<p>If nothing happens, go to the <a id="fallback" href="{{ '/' | relative_url }}">home page</a>.</p>
+
+<script>
+(function () {
+  var base = {{ '/' | relative_url | jsonify }};
+  if (!base || base.slice(-1) !== '/') base += '/';
+
+  var path = location.pathname || '';
+  var fallback = document.getElementById('fallback');
+
+  function go(url) {
+    if (fallback) fallback.setAttribute('href', url);
+    location.replace(url);
+  }
+
+  // Old Jekyll / crawler URLs: .../README.html → parent directory
+  if (/\/README\.html$/i.test(path)) {
+    go(path.replace(/\/README\.html$/i, '/'));
+    return;
+  }
+
+  // Any other miss: climb one directory under the site baseurl
+  var trimmed = path.replace(/\/+$/, '');
+  var parts = trimmed.split('/').filter(Boolean);
+  var baseParts = base.replace(/\/+$/, '').split('/').filter(Boolean);
+
+  if (parts.length > baseParts.length) {
+    parts.pop();
+    go('/' + parts.join('/') + '/');
+    return;
+  }
+
+  go(base);
+})();
+</script>

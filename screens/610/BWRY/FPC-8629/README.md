@@ -1,4 +1,11 @@
+---
+title: "FPC-8629 — 6.1-inch BWRY e-paper panel"
+description: "FPC-8629 6.1-inch BWRY e-paper panel from SL-NEWTON-PRO-610-BWRY. Flex markings, photos, and driver notes."
+---
+
 # FPC-8629
+
+FPC-8629 is a 6.1-inch BWRY e-paper panel. From Solum SL-NEWTON-PRO-610-BWRY ESL tags.
 
 ![Panel](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp)
 
@@ -23,9 +30,9 @@ Four-color **6.1"** panel, 648×480. Flex **FPC-8629**
 
 | Tag                                                                                                                         | Panel source                                                                      |
 | --------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-NEWTON-PRO-610-BWRY/README.md) |
+| ![SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/pictures/SL-NEWTON-PRO-610-BWRY-black-front-01.webp) | [SL-NEWTON-PRO-610-BWRY](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/) |
 
-Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
+Example sketch: [panel.ino](../../../../tags/solum/SL-NEWTON-PRO-610-BWRY/code/panel.ino).
 
 ## References from photos
 
@@ -39,3 +46,4 @@ Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/m
 ![SL-NEWTON-PRO-610-BWRY-black-screen-02](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-02.webp)
 
 ![SL-NEWTON-PRO-610-BWRY-black-screen-03](pictures/SL-NEWTON-PRO-610-BWRY-black-screen-03.webp)
+

@@ -1,4 +1,11 @@
+---
+title: "SE2581JS0G1 — 5.81-inch BWR e-paper panel"
+description: "SE2581JS0G1 5.81-inch BWR e-paper panel from VU-5.9-GU110-BWR. Flex markings, photos, and driver notes."
+---
+
 # SE2581JS0G1
+
+SE2581JS0G1 is a 5.81-inch BWR e-paper panel. From Vusion VU-5.9-GU110-BWR ESL tags.
 
 ![Panel](pictures/VU-5.9-GU110-BWR-gray-screen-01.webp)
 
@@ -22,9 +29,9 @@ Pervasive vendor library.
 
 | Tag                                                                                                                    | Panel source                                                                        |
 | ---------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- |
-| ![VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | [VU-5.9-GU110-BWR](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/README.md) |
+| ![VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/pictures/VU-5.9-GU110-BWR-gray-front-01.webp) | [VU-5.9-GU110-BWR](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR) |
 
-Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/code/panel.ino).
+Example sketch: [panel.ino](../../../../tags/vusion-ses_imagotag/VU-5.9-GU110-BWR/code/panel.ino).
 
 ## References from photos
 
@@ -39,3 +46,4 @@ Example sketch: [panel.ino](https://github.com/joshfornow/My-e-Paper-Wiki/blob/m
 ![VU-5.9-GU110-BWR-gray-screen-02](pictures/VU-5.9-GU110-BWR-gray-screen-02.webp)
 
 ![VU-5.9-GU110-BWR-gray-screen-03](pictures/VU-5.9-GU110-BWR-gray-screen-03.webp)
+

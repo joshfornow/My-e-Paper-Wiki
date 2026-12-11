@@ -1,3 +1,8 @@
+---
+title: "Hanshow Polaris Pro — KEGM028002E02-J661"
+description: "Hanshow Polaris Pro e-paper ESL tag, model Polaris Pro-280Q-N, panel KEGM028002E02-J661, 2.9-inch class. Photos, markings, and flex references."
+---
+
 # HS-290-POLARIS-PRO-BWRY
 
 Hanshow **Polaris Pro-280Q-N**, white housing. Four-color (BWRY) 2.8" class tag.
@@ -12,9 +17,9 @@ Hanshow **Polaris Pro-280Q-N**, white housing. Four-color (BWRY) 2.8" class tag.
 | Name    | Polaris Pro                                                                  |
 | Model   | Polaris Pro-280Q-N                                                           |
 | Housing | white                                                                        |
-| Panel   | [KEGM028002E02-J661](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/screens/290/BWRY/KEGM028002E02-J661/README.md) |
+| Panel   | [KEGM028002E02-J661](../../../screens/290/BWRY/KEGM028002E02-J661/) |
 
-Details in [doc/references.md](https://github.com/joshfornow/My-e-Paper-Wiki/blob/main/tags/hanshow/HS-290-POLARIS-PRO-BWRY/doc/references.md).
+Details in [doc/references.md](doc/references.html).
 
 ## Panel
 
